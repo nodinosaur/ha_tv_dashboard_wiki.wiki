@@ -1,0 +1,39 @@
+### First Run configuration
+
+The app should automatically detect any Home Assistant instance that is on the same network as your Android TV device.
+
+![Step one](images/setup-connect-01.png)
+
+Navigate to select the instance you wish to use.
+
+![Step two](images/setup-connect-02.png)
+
+![Step three](images/setup-connect-03.png)
+
+
+
+
+If the server is not shown, then you can enter the Home Assistant address:
+
+![Step five](images/setup-connect-05.png)
+
+![Step six](images/setup-connect-06.png)
+
+Once the Home Assistant instance has been selected you will be asked to ender your login credentials so that HA TV Dashboard can request an access token.
+
+![Step four](images/setup-connect-04.png)
+
+If everything has gone OK, you will see a confirmation screen.
+
+![Step seven](images/setup-connect-07.png)
+
+Name the Android TV device. i.e. LoungeTV, LoftTV
+
+![Step eight](images/setup-connect-08.png)
+
+From here you will be taken to the app home screen.
+
+Next you need to configure:
+* [Configure Overlay Permission](HA-TV-Dashboard-configure-overlay)
+* [Configure MQTT](HA-TV-Dashboard-configure-mqtt)
+* [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
