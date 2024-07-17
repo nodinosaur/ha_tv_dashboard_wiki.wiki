@@ -15,13 +15,13 @@ Navigate to select the instance you wish to use.
 
 If the server is not shown, then you can enter the Home Assistant address:
 
-![Step five](images/setup-connect-05.png)
+![Step five](images/setup-connect-04.png)
 
-![Step six](images/setup-connect-06.png)
+![Step six](images/setup-connect-05.png)
 
 Once the Home Assistant instance has been selected you will be asked to ender your login credentials so that HA TV Dashboard can request an access token.
 
-![Step four](images/setup-connect-04.png)
+![Step four](images/setup-connect-06.png)
 
 If everything has gone OK, you will see a confirmation screen.
 
