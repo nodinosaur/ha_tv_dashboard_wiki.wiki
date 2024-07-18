@@ -28,7 +28,8 @@ action:
       title: Front Door
       data:
         image: "{{ image }}"
-        video: "{{ video }} "
+        video: hls
+        icon: http://<host-ip-address>:8123/local/nest/nest_doorbell_150px.png
         filter: doorbell
         entity_id: camera.front_door
         camera_name: Front Door
@@ -40,8 +41,6 @@ action:
           transparency: 5
           color: grey
           interrupt: 1
-          image: "{{ image }}"
-          icon: http://<host-ip-address>:8123/local/nest/nest_doorbell_150px.png
     enabled: true
 mode: single
 ```
