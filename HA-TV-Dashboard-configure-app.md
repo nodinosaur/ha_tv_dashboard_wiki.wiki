@@ -1,6 +1,19 @@
-### First Run configuration
+### Best practices
+**Create a new user** for the HA TV Dashboard, a suggestion might be calling it `Television`
 
-The app should automatically detect any Home Assistant instance that is on the same network as your Android TV device.
+**How do I do this?**
+- Open Home Assistant `Settings`
+- Scroll down and select `People`
+- Click on `Users` in the top tab bar
+- Tap `+ ADD USER`
+- Fill out the form
+  - You can set `Local access only` to `on` as this app is not portable
+
+![Step one](images/setup-user-00.png)
+
+### Launching the app and first Run configuration
+
+The app should automatically detect any Home Assistant instances that are on the same network as your Android TV device, in this example there are two.
 
 ![Step one](images/setup-connect-01.png)
 

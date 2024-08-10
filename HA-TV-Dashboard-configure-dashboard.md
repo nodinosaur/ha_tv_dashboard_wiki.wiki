@@ -18,3 +18,24 @@ Only one Dashboard is available in the main navigation. But you can add more tha
 
 ![Select Home Assistant Instance](images/add-dashboard-03.png)
 
+### Kiosk mode
+It is recommended that you configure your TV dashboard to use [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode/blob/master/README.md) which can be installed via [HACS](https://hacs.xyz/).
+Once installed then:
+- On your computer, go to the dashboard, 
+- Press the pencil icon (edit), 
+- Press the overflow menu (_the three dots on the top right_), 
+- Then choose `Raw configutation editor`
+- Paste the follow at the top of the configuration:
+```
+kiosk_mode:
+  non_admin_settings:
+    kiosk: true
+    hide_header: true
+    hide_sidebar: true
+    ignore_entity_settings: true
+```
+- save the changes
+- when adding you dashboard path append `?kiosk` to the end, so for example:
+  - `dashboard-television/0` 
+  becomes 
+  - `dashboard-television/0?kiosk`
