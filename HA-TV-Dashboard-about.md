@@ -4,7 +4,7 @@
 ![chromecast with google tv](images/chromecast-with-google-tv.png)  
 
 ### Download
-[![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://play.google.com/store/apps/details?id=io.homeassistant.companion.androidtv)
+[![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://bit.ly/3MgvTli)
 
 
 A Home Assistant Android TV companion app that displays pop up activity notifications, can display a Home Assistant Dashboard and MQTT custom notifications.
