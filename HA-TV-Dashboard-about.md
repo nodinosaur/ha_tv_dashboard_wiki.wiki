@@ -3,6 +3,14 @@
 
 ![chromecast with google tv](images/chromecast-with-google-tv.png)  
 
+
+#### Android OS level requirements:
+
+```
+minSdk = 31 (Android 12)
+targetSdk = 35 (Android 15)
+```
+
 ### Download
 [![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://bit.ly/3MgvTli)
 
