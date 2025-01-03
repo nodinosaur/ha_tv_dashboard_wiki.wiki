@@ -36,3 +36,10 @@ To make the most of the application it is recommended that you have _some_ of th
 [Websocket API](https://www.home-assistant.io/integrations/websocket_api/) | for debugging & curiosity
 [Local Calendar](https://www.home-assistant.io/integrations/local_calendar) | used with [MQTT Calendar event script](MQTT-script-send-today-calendar-events)
 [MQTT](https://www.home-assistant.io/integrations/mqtt) | To take advantage of the additional data you can display on Home Assistant TV Dashboard has you need the MQTT integration
+
+---
+
+
+### Like what been built? Support the project:
+
+[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/hatvdash)
