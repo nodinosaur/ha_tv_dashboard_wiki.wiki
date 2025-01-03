@@ -40,6 +40,6 @@ To make the most of the application it is recommended that you have _some_ of th
 ---
 
 
-### Like what been built? Support the project:
+### Like what's been built? Support the project:
 
 [![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/hatvdash)
