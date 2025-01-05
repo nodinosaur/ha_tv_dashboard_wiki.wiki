@@ -15,12 +15,8 @@ trigger:
 condition: []
 action:
   - variables:
-      local_ip: |
-        http://{{ states('sensor.local_ip') }}:8123
       image: >-
-        http://<host-ip-address>:8123/api/nest/event_media/{{trigger.event.data.device_id}}/{{ trigger.event.data.nest_event_id}}/thumbnail
-      video: >-
-        http://<host-ip-address>:8123/api/nest/event_media/{{trigger.event.data.device_id}}/{{ trigger.event.data.nest_event_id }}
+        http://<ha-ip-address>:8123/api/nest/event_media/{{trigger.event.data.device_id}}/{{ trigger.event.data.nest_event_id}}/thumbnail
   - service: notify.mobile_app_loungetv
     metadata: {}
     data:
@@ -29,7 +25,7 @@ action:
       data:
         image: "{{ image }}"
         video: hls
-        icon: http://<host-ip-address>:8123/local/nest/nest_doorbell_150px.png
+        icon: http://<ha-ip-address>:8123/local/nest/nest_doorbell_150px.png
         filter: person
         entity_id: camera.front_door
         camera_name: Front Door

@@ -21,20 +21,20 @@ curl http://localhost:7676/show
 
 ```bash
 # is alive?
-curl http://<host-ip-address>:7676/
+curl http://<ha-ip-address>:7676/
 # output: OK 2024-07-14 05:26:48
 
 # is available
-curl http://<host-ip-address>:7676/available
+curl http://<ha-ip-address>:7676/available
 # output: OK 2024-07-14 05:26:48
 
 # app verion?
-curl http://<host-ip-address>:7676/about
+curl http://<ha-ip-address>:7676/about
 # output: 110
 # the app version number
 
 # not implemented?
-curl http://<host-ip-address>:7676/show
+curl http://<ha-ip-address>:7676/show
 # output: No params given - 2024-07-14 05:26:48
 ```
 
