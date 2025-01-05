@@ -36,8 +36,8 @@ actions:
         video: hls
         icon: "{{ local_ip }}/local/nest/nest_camera_150px.png"
         filter: doorbell
-        entity_id: camera.front_door
-        camera_name: Front Door
+        entity_id: camera.front_cam
+        camera_name: Front Cam
         config:
           fontsize: medium
           position: bottom-right
