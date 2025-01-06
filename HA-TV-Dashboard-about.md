@@ -15,7 +15,7 @@ targetSdk = 35 (Android 15)
 [![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://bit.ly/3MgvTli)
 
 
-A Home Assistant Android TV companion app that displays pop up activity notifications, can display a Home Assistant Dashboard and MQTT custom notifications.
+The official "unofficial" Home Assistant Android TV companion app that displays pop up activity notifications, can display a Home Assistant Dashboard and MQTT custom notifications.
 
 
 You can use this application to display notifications from Home Assistant. An overlay with the message content will appear for a configurable amount of seconds and then disappear again. Sending images and video feeds from a security cam and custom icons are supported too. Icons are essentially the same as images (any image format supported by Android TV is supported)
