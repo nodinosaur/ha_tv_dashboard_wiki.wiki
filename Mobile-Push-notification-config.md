@@ -59,8 +59,6 @@ data:
       duration: 8
       transparency: 5
       color: grey
-      image: http://<ha-ip-address>:8123/local/tmp/front_door_test_image.jpg
-      icon: http://<ha-ip-address>:8123/local/nest/nest_doorbell_150px.png
   title: Front Cam
   message: Person detected
 ```
