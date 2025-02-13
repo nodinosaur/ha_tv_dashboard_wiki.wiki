@@ -19,7 +19,7 @@ see: [integrations/notify](https://www.home-assistant.io/integrations/notify)
 | `filter`      | `String` | Group notifications by filter types. i.e. person, doorbell | `""` | ✓ |
 | `entity_id`   | `String` | The camera entity id to fetch the feed from | not set | ✗ |
 | `camera_name` | `String` | The name of the camera | `""` | ✓ |
-| `video`       | `String` | The type of live feed: `hls`, `rstp://<path to feed>`  (needs testing), `http://<path to feed>` (needs testing) or `unset` for when no video is to be shown | `""` | ✓ |
+| `video`       | `String` | The type of live feed: `hls`(_works reliably_), `rstp://<path to feed>`  (_fails with some devices_), `http://<path to feed>` (_currently broken_) or `unset` for when no video is to be shown | `""` | ✓ |
 | `image`       | `String` | full path to the image i.e `http://<ha-ip-address>:8123/local/tmp/front_door_test_image.jpg`| `""` | ✓ |
 | `icon`        | `String` | full path to the image i.e `http://<ha-ip-address>:8123/local/nest/nest_doorbell_150px.png`| `""` | ✓ |
 | `config`      | `String` | `YAML` config below required | not set | ✗ |
