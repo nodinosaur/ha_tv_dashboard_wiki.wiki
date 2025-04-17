@@ -36,6 +36,8 @@
 ---
 
 ### Additional 
+* [How to get logs](How-to-get-logs)
 * [Developer mode](Developer-mode)
+* [How to reset HA TV Dashboard](How-to-reset-ha-tv)
 * [How to Report Issues](How-to-report-issues)
 * [Assets](Graphical-assets)
