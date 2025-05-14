@@ -12,7 +12,6 @@
 * [Config](Mobile-Push-notification-config)
 * [Mobile Push Notifcation Camera Snapshot Example Automation](Mobile-Push-notifcation-camera-snapshot-example-automation)
 * [Nest Hello Doorbell Person Detection](Mobile-Push-notification-Detect-person)
-* [Nest Hello Doorbell Pressed](Mobile-Push-notification-Pressed)
 * [Notification types](Mobile-Push-notification-types)
 
 ---
