@@ -1,18 +1,25 @@
 ### Home Assistant TV Dashboard
-**CAUTION:** This application has been tested and confirmed to work as designed on the [Chromecast with Google TV](https://store.google.com/config/chromecast_google_tv)
+⚠️⚠️ **CAUTION:** ⚠️⚠️ 
 
-![chromecast with google tv](images/chromecast-with-google-tv.png)  
+This application has been tested and confirmed to work as designed on the [Chromecast with Google TV](https://www.androidpolice.com/chromecast-with-google-tv-hd-vs-4k/):
+
+![chromecast with google tv](images/chromecast-with-google-tv.png)
+
+and the newer [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer):
+![chromecast with google tv](images/google_tv_streamer.png)  
 
 
 #### Android OS level requirements:
 
-```
-minSdk = 31 (Android 12)
-targetSdk = 35 (Android 15)
+```kotlin
+minSdk = 30 (Android 11) // it will work, but such old devices have many issues (if you have Android 11 it is time to upgrade!)
+targetSdk = 34 (Android 14)
 ```
 
 ### Download
 [![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://bit.ly/3MgvTli)
+
+## Or direct APK download on the [releases page](https://github.com/nodinosaur/ha_tv_dashboard_wiki/releases/).
 
 
 The official "unofficial" Home Assistant Android TV companion app that displays pop up activity notifications, can display a Home Assistant Dashboard and MQTT custom notifications.
