@@ -5,7 +5,9 @@ This application has been tested and confirmed to work as designed on the [Chrom
 
 ![chromecast with google tv](images/chromecast-with-google-tv.png)
 
+
 and the newer [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer):
+
 ![chromecast with google tv](images/google_tv_streamer.png)  
 
 
