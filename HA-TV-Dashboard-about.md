@@ -1,14 +1,16 @@
 ### Home Assistant TV Dashboard
-⚠️⚠️ **CAUTION:** ⚠️⚠️ 
 
-This application has been tested and confirmed to work as designed on the [Chromecast with Google TV](https://www.androidpolice.com/chromecast-with-google-tv-hd-vs-4k/):
+> [!IMPORTANT]
+> This application has been tested and confirmed to work as designed on the following devices:
 
-![chromecast with google tv](images/chromecast-with-google-tv.png)
+| Device          | Image      |
+|:------------- |:------------- |
+| [Chromecast with Google TV](https://www.androidpolice.com/chromecast-with-google-tv-hd-vs-4k/) | ![chromecast with google tv](images/chromecast-with-google-tv.png) |
+| [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer) | ![chromecast with google tv](images/google_tv_streamer.png) |
 
+Users of many other devices have confirmed the application works issue free, you will have to try and please feed back on the [issues](https://github.com/nodinosaur/ha_tv_dashboard_wiki/issues) page.
 
-and the newer [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer):
-
-![chromecast with google tv](images/google_tv_streamer.png)  
+ 
 
 
 #### Android OS level requirements:
