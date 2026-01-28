@@ -21,7 +21,7 @@ targetSdk = 34 (Android 14)
 ```
 
 ### Download
-[![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://bit.ly/3MgvTli)
+[![Get it on Google Play](images/GetItOnGooglePlay_Badge_Web_color_English.png)](https://play.google.com/store/apps/details?id=io.homeassistant.companion.androidtv)
 
 ## Or direct APK download on the [releases page](https://github.com/nodinosaur/ha_tv_dashboard_wiki/releases/).
 
