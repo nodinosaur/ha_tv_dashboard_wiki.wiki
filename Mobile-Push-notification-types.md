@@ -19,14 +19,7 @@ Every card can also have [buttons](Mobile-Push-notification-actions), and the lo
   <img src="images/showcase/05-notifications.jpg" alt="Three info cards over a film" width="820">
 </p>
 
-A title and a message on a coloured card, with a stripe down its left side. Each type has its own colours; set your own with `color` (the card) and `priority_color` (the stripe).
-
-| `notif_type` | Stripe | Card |
-| :--- | :--- | :--- |
-| `info` | 🟩 green | off-white |
-| `alert` | 🟧 amber | pale yellow |
-| `status` | 🟦 blue | light blue |
-| `warning` | 🟥 red | light pink |
+A title and a message on a card, with a coloured stripe down its left side. `info`, `alert`, `status` and `warning` all use this card. Set its colours with `color` (the card) and `priority_color` (the stripe).
 
 ```yaml
 action: notify.mobile_app_<tv>
@@ -72,6 +65,10 @@ Then close it once the door is opened, with [`clear_notification`](Mobile-Push-n
 
 <details>
 <summary><b>A warning that stays until you've seen it</b></summary>
+
+<p align="center">
+  <img src="images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="600">
+</p>
 
 ```yaml
 alias: Garage left open

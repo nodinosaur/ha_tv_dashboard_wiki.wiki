@@ -8,6 +8,10 @@ In the examples, replace `notify.mobile_app_<tv>` with your TV's notify action (
 
 ### Buttons
 
+<p align="center">
+  <img src="images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="600">
+</p>
+
 Add up to three buttons with `actions`. Each needs an `action` (the name your automation waits for) and a `title` (the text on the button).
 
 ```yaml
