@@ -32,7 +32,7 @@ Links such as `hatvdash://dashboard/<path>`, `hatvdash://cameras/<camera>` and `
 - Refreshed Settings, top bar, dialogs and sign-in screens, with the official Home Assistant logo.
 - **Settings → Help**: five tabs on what the app can do, with examples for your TV and QR codes to the [video guides](https://www.youtube.com/@androidalliance8235) and [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints).
 - **Hide any tab** you don't use: Settings → App → Options → Tabs.
-- **Private certificates**: a certificate authority installed on the TV is now trusted, for Home Assistant servers with a self-signed certificate.
+- **Clearer certificate errors**: when a secure connection fails, the app says to use `http://`, or a certificate from a public authority such as Let's Encrypt. A certificate authority you installed on the TV is now trusted too, on TVs that let you install one.
 - A clearer message when a typed address can't be reached, saying what went wrong and what to try.
 
 ### 🐞 Fixes

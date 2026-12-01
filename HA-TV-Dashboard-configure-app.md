@@ -35,7 +35,13 @@ If it can't connect, the app says why, and what to try:
 | Nothing answered | Check the address and the port (usually `8123`), and that the TV and Home Assistant are on the same network |
 | Didn't answer in time | Is Home Assistant running? Is the port right? |
 | Can't find that name | Use Home Assistant's IP address instead |
-| Doesn't trust the certificate | Use `http://` if Home Assistant isn't set up for `https`, or install your certificate authority on the TV, if your TV allows it (**Settings → Security**) |
+| The secure connection failed | Use `http://` if Home Assistant isn't set up for `https`. For `https`, see the note below |
+
+> [!NOTE]
+> **"The secure connection failed"** means the TV doesn't trust Home Assistant's certificate.
+> - **No `https` at home?** Use `http://`, for example `http://192.168.1.10:8123`.
+> - **Want `https`?** Give Home Assistant a certificate from a public authority, such as [Let's Encrypt](https://letsencrypt.org/). [Home Assistant Cloud (Nabu Casa)](https://www.nabucasa.com/) and the [DuckDNS add-on](https://github.com/home-assistant/addons/blob/master/duckdns/DOCS.md) set one up for you.
+> - **A self-signed certificate** needs your own certificate authority installed on the TV. The **NVIDIA Shield** (Android 11) has no screen to install one, so a self-signed certificate can't work there.
 
 ### Step 2 · Sign in
 
