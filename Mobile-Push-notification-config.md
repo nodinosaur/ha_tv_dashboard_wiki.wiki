@@ -107,4 +107,8 @@ See them all, with pictures, in **[Notification types](Mobile-Push-notification-
 
 ### The notification history
 
+<p align="center">
+  <img src="images/tv/notification-weather.jpg" alt="The Notifications tab with two camera notifications, and a weather card at the bottom right" width="760">
+</p>
+
 Camera notifications sent without a `notif_type` are kept on the **Notifications** tab, newest first, with their picture. In **Quick Settings** (top right of the main screen), **Pause notifications** stops them appearing for a while, and **Clear notifications** empties the history.

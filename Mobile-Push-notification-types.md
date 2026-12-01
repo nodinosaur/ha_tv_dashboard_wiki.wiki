@@ -172,7 +172,7 @@ Ready-made cards that read your Home Assistant sensors. They're also available o
 
 #### 🌤️ Weather
 
-<p align="center"><img src="images/script-mqtt-weather.png" alt="The weather card on Google TV" width="560"></p>
+<p align="center"><img src="images/tv/notification-weather.jpg" alt="The weather card at the bottom right, over the app's Notifications tab" width="760"></p>
 
 Change `weather.home` to your weather entity, such as `weather.forecast_home`.
 
