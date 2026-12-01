@@ -92,6 +92,11 @@ max_exceeded: silent
 
 ### Answer it from the sofa
 
+
+<p align="center">
+  <img src="images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="520">
+</p>
+
 Add buttons, and the TV can unlock the door. See [Notification buttons](Mobile-Push-notification-actions) for the automation that waits for the press.
 
 ```yaml

@@ -36,6 +36,10 @@ Buttons work on these notification types:
 
 Notifications sent over MQTT can't have buttons.
 
+<p align="center">
+  <img src="images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="520">
+</p>
+
 **What you see on the TV:**
 - While a notification with buttons is showing, **it has the remote**. The first button is selected; OK presses it. The remote doesn't reach the app you're watching until the notification closes.
 - **Pressing a button closes the notification.**
