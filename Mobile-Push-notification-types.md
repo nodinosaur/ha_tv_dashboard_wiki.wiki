@@ -151,6 +151,10 @@ Full automations: [Camera snapshot](Mobile-Push-notifcation-camera-snapshot-exam
 
 ### Image
 
+<p align="center">
+  <img src="images/tv/notification-image.jpg" alt="A camera picture at the bottom left of the TV" width="760">
+</p>
+
 A picture on its own, such as a weather map, a chart or a camera snapshot. `message` can be empty.
 
 ```yaml
@@ -167,6 +171,8 @@ data:
 ```
 
 > [!TIP]
+> **A camera's picture right now:** use `http://<your-home-assistant>:8123/api/camera_proxy/camera.front_door`. The app signs in to Home Assistant for it, so it works without a token in the address. It can take a few seconds to appear.
+>
 > Files in your Home Assistant `config/www` folder are served at `http://<your-home-assistant>:8123/local/…`. Save a snapshot there with `camera.snapshot`, then send its address.
 
 ---
