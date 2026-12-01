@@ -10,6 +10,9 @@ Shown beside a notification's text with `icon`.
 | :--- | :---: | :--- |
 | [`nest_doorbell_150px.png`](images/nest_doorbell_150px.png) | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/nest_doorbell_150px.png" alt="Doorbell icon" width="75"> | 150 × 150 |
 | [`nest_camera_150px.png`](images/nest_camera_150px.png) | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/nest_camera_150px.png" alt="Camera icon" width="75"> | 150 × 150 |
+| [`washing_machine_150px.png`](images/washing_machine_150px.png) | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/washing_machine_150px.png" alt="Washing machine icon" width="75"> | 150 × 150 |
+
+The washing machine is the `mdi:washing-machine` icon from [Material Design Icons](https://pictogrammers.com/library/mdi/) by Pictogrammers, under the [Pictogrammers Free License](https://pictogrammers.com/docs/general/license/), on a blue disc so it reads on dark and light cards.
 
 ### Placeholders
 
