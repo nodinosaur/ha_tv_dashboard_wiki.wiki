@@ -119,6 +119,11 @@ data:
       duration: 20
 ```
 
+<p align="center">
+  <img src="images/tv/notification-click-to-open.jpg" alt="A camera notification with a white focus ring: Press OK to open the camera" width="520"><br>
+  <em>The white ring shows that <kbd>OK</kbd> opens the camera</em>
+</p>
+
 It works on camera, `info` and `image` notifications. A notification with a `clickAction` takes the remote while it shows, like one with buttons: OK opens the target, Back or the timer just close it.
 
 - **With buttons too:** the first button is selected. Press Up to reach the picture or video, then OK to open.
