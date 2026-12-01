@@ -34,6 +34,11 @@ data:
       duration: 30
 ```
 
+<p align="center">
+  <img src="images/tv/notification-info.jpg" alt="An info card: Washing machine, The cycle has finished" width="420"><br>
+  <em>With no colours set</em>
+</p>
+
 <details>
 <summary><b>An automation: tell the TV when the washing is done</b></summary>
 

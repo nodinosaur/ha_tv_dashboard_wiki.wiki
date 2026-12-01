@@ -27,7 +27,11 @@ data:
       duration: 8
 ```
 
-A card appears at the bottom right of the TV, over whatever is playing, for 8 seconds.
+A card appears at the bottom right of the TV, over whatever is playing, for 8 seconds:
+
+<p align="center">
+  <img src="images/tv/notification-info.jpg" alt="An info card on the TV" width="420">
+</p>
 
 > [!IMPORTANT]
 > **Nothing appeared?** A notification needs `notif_type` or `config` under the inner `data`, even an empty `config:`. Without either, the TV accepts the message and shows nothing. Also check that [overlays are allowed](HA-TV-Dashboard-configure-overlay).
