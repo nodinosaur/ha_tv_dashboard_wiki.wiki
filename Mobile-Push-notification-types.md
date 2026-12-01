@@ -39,6 +39,35 @@ data:
   <em>With no colours set</em>
 </p>
 
+#### 😀 Emojis and live values
+
+Emojis work in the title and message, and make a card easy to read from the sofa.
+
+<p align="center">
+  <img src="images/tv/notification-info-emoji.jpg" alt="An info card: Passive cooling active. Home cools passively, battery 100%, 2.49 kW" width="560">
+</p>
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Passive cooling active
+  message: Home cools passively • 🔋 100% • ⚡️ 2.49 kW
+  data:
+    notif_type: info
+    config:
+      position: top-right
+      duration: 30
+```
+
+In an automation, fill in the numbers from your sensors. Change the two sensors to yours:
+
+```yaml
+message: >-
+  Home cools passively •
+  🔋 {{ states('sensor.home_battery_level') }}% •
+  ⚡️ {{ states('sensor.solar_power') }} kW
+```
+
 <details>
 <summary><b>An automation: tell the TV when the washing is done</b></summary>
 
