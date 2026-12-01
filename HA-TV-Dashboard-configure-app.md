@@ -50,3 +50,11 @@ Next you need to configure:
 * [Configure Overlay Permission](HA-TV-Dashboard-configure-overlay)
 * [Configure MQTT](HA-TV-Dashboard-configure-mqtt)
 * [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
+
+### Hiding tabs
+
+From version 2026.12.0, you can hide any of the app's tabs (Notifications, Dashboard, Cameras) in `Settings` → `App` → `Options` → `Tabs`. One tab always stays. A hidden tab keeps its place, so it comes back where it was.
+
+### Help on the TV
+
+`Settings` → `Help` explains what the app can do and how to use it, with examples for your TV, such as its notify action and links to your dashboards.

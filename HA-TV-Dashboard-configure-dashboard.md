@@ -18,6 +18,14 @@ Only one Dashboard is available in the main navigation. But you can add more tha
 
 ![Select Home Assistant Instance](images/add-dashboard-03.png)
 
+### Remote control: Cursor or Focus
+
+From version 2026.12.0, you can move around your dashboard without the on-screen pointer. In `Settings` → `Dashboard` → `Settings`, set `Remote control` to `Focus`, and the arrows move from card to card. `Cursor` stays the default. See [Remote control and mouse](Remote-control-and-mouse).
+
+### Opening a dashboard from Home Assistant
+
+From version 2026.12.0, an automation can open any dashboard in the app by its path. See [Open the app from Home Assistant](Open-the-app-from-Home-Assistant).
+
 ### Kiosk mode
 It is recommended that you configure your TV dashboard to use [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode/blob/master/README.md) which can be installed via [HACS](https://hacs.xyz/).
 Once installed then:

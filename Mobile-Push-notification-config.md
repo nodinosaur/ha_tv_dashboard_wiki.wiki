@@ -23,6 +23,9 @@ see: [integrations/notify](https://www.home-assistant.io/integrations/notify)
 | `image`       | `String` | full path to the image i.e `http://<ha-ip-address>:8123/local/tmp/front_door_test_image.jpg`| `""` | ✓ |
 | `icon`        | `String` | full path to the image i.e `http://<ha-ip-address>:8123/local/nest/nest_doorbell_150px.png`| `""` | ✓ |
 | `config`      | `String` | `YAML` config below required | not set | ✗ |
+| `tag`         | `String` | A name for the notification, so it can be closed with [`clear_notification`](Mobile-Push-notification-commands) and recognised in [button events](Mobile-Push-notification-actions). _From 2026.12.0_ | not set | ✓ |
+| `actions`     | `List`   | Up to three buttons, each with `action` and `title`. See [Notification buttons and click to open](Mobile-Push-notification-actions). _From 2026.12.0_ | not set | ✓ |
+| `clickAction` | `String` | What OK on the notification opens: `entityId:camera.<name>` or a dashboard path such as `/lovelace/cameras`. See [Notification buttons and click to open](Mobile-Push-notification-actions). _From 2026.12.0_ | not set | ✓ |
 
 ### `config` Configuration variables
 
@@ -35,6 +38,8 @@ see: [integrations/notify](https://www.home-assistant.io/integrations/notify)
 | `transparency` | `Int`     | `0` is `80%`, `1` is `0%`, `2` is `25%`, `3` is `50%`, `4` is 75%, `5` is `100%` | `5` | ✓ |
 | `width`        | `Int`     | Units are Android's *Device Independent Pixels*  default size is `240`, `480` is double etc. Increments in units of `4dp` | `240` | ✓ |
 | `show_frame`   | `Boolean` | `true` or `false`. | `true` | ✓ |
+| `audio`        | `Boolean` | `true` plays the camera's sound (camera notifications only). See [Camera sound](Camera-sound). _From 2026.12.0_ | silent | ✓ |
+| `volume`       | `Int`     | The camera's sound level, `0` to `100`, used with `audio: true`. _From 2026.12.0_ | `100` | ✓ |
 
 
 **CAUTION:** Be very careful with variable and properties being sent to HA TV Dashboard, mispelled variables and properties can corrupt the internal database. The only fix is a reset of the app!
@@ -99,6 +104,12 @@ data:
 
 ![mobile notification dev tools test](images/mobile-push-notification-dev-tools-test-02.png)
 
+
+### Buttons, commands and sound
+
+- [Notification buttons and click to open](Mobile-Push-notification-actions): buttons that run an automation, and OK to open a camera or dashboard
+- [Notification commands](Mobile-Push-notification-commands): open an app, control media, set the volume and more, with nothing shown
+- [Camera sound](Camera-sound): hear a camera in a notification
 
 ### Example _Mobile notification_ automations:
 

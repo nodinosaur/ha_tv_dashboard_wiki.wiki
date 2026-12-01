@@ -5,6 +5,8 @@
 * [Configure MQTT](HA-TV-Dashboard-configure-mqtt)
 * [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
 * [Configure Notifications for Android TV Server](HA-TV-Dashboard-configure-NfATv)
+* [Remote control and mouse](Remote-control-and-mouse)
+* [Open the app from Home Assistant](Open-the-app-from-Home-Assistant)
 
 ---
 
@@ -13,6 +15,9 @@
 * [Mobile Push Notifcation Camera Snapshot Example Automation](Mobile-Push-notifcation-camera-snapshot-example-automation)
 * [Nest Hello Doorbell Person Detection](Mobile-Push-notification-Detect-person)
 * [Notification types](Mobile-Push-notification-types)
+* [Notification buttons and click to open](Mobile-Push-notification-actions)
+* [Notification commands](Mobile-Push-notification-commands)
+* [Camera sound](Camera-sound)
 
 ---
 

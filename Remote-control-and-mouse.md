@@ -1,0 +1,37 @@
+## Remote control and mouse
+
+_From version 2026.12.0 (156)._
+
+### Moving around your dashboard: Cursor or Focus
+
+There are two ways to use your Home Assistant dashboard with the remote. Choose one in `Settings` → `Dashboard` → `Settings` → `Remote control`. The change applies to the open dashboard straight away.
+
+**Cursor** (the default, as before)
+- The D-pad moves an on-screen pointer, and OK taps whatever is under it.
+- Push the pointer against an edge of the screen to scroll. It scrolls whatever is under the pointer, so Home Assistant's settings pages and long lists inside dialogs scroll too.
+- Back shows the app's tabs.
+
+**Focus**
+- No pointer. The arrows move from card to card, in the direction you press, and the dashboard scrolls to keep the selected card in view. A blue outline shows which card is selected.
+- The arrows also reach the dashboard's view tabs at the top and the Home Assistant sidebar.
+- OK selects: it runs the card's tap action, switches the view, or opens a page from the sidebar.
+- In a dialog, such as a card's more-info dialog, the arrows stay inside it. A slider moves with the arrows along it.
+- Back closes an open Home Assistant dialog first. With no dialog open, it shows the app's tabs.
+- **Hold actions can't be done from the remote**, because Home Assistant has no key for them. Use the Cursor or a mouse for those.
+
+The sign-in page always uses the pointer.
+
+### Using a mouse
+
+You can plug a USB mouse into the TV, or pair a Bluetooth one, and use it alongside the remote.
+
+- **Click** anything in the app's own screens: Settings, the tabs, Cameras, Home Control, dialogs and Support. The control you click is selected, so the remote carries on from there.
+- **Right-click is Back**, as the remote's Back button.
+- **On the dashboard**, the mouse works as it would in a browser, in both Cursor and Focus mode, and the wheel scrolls whatever is under the pointer. Clicking the dashboard while the app's tabs are showing hides them.
+- A mouse can't long-press. To delete a wallpaper you added (a long press on its card), use the remote.
+- Moving the mouse over a control doesn't select it; click it.
+
+### See also
+
+- [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
+- [Open the app from Home Assistant](Open-the-app-from-Home-Assistant)

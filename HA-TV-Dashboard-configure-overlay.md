@@ -2,6 +2,8 @@
 
 Draw over other apps permission: Permission is required to create an overlay.
 
+From version 2026.12.0, the [notification commands](Mobile-Push-notification-commands) that open an app or a dashboard need it too.
+
 ⚠️ IMPORTANT NOTICE ⚠️:
 
 Depending on the Android version and manufacturer this option may not be available in the system setting menu. In this case, you will have to enable it via an ADB command. After enabling `USB debugging` on your AndroidTV, you can send the command using a computer or other device that can send ADB commands. 

@@ -98,3 +98,7 @@ data:
 ```
 
 </details>
+
+---
+
+Info, image and camera notifications can also have buttons, and can open a camera or dashboard: see [Notification buttons and click to open](Mobile-Push-notification-actions). To make the TV do something without showing anything, see [Notification commands](Mobile-Push-notification-commands).
