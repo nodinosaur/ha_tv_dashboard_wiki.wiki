@@ -26,7 +26,7 @@ The sign-in page always uses the pointer.
 You can plug a USB mouse into the TV, or pair a Bluetooth one, and use it alongside the remote.
 
 - **Click** anything in the app's own screens: Settings, the tabs, Cameras, Home Control, dialogs and Support. The control you click is selected, so the remote carries on from there.
-- **Right-click is Back**, as the remote's Back button.
+- **Right-click is Back**, as the remote's Back button: in the app's screens, its dialogs and the Home Control panel. It does nothing on a notification; use the remote's <kbd>Back</kbd> there.
 - **On the dashboard**, the mouse works as it would in a browser, in both Cursor and Focus mode, and the wheel scrolls whatever is under the pointer. Clicking the dashboard while the app's tabs are showing hides them.
 - A mouse can't long-press. To delete a wallpaper you added (a long press on its card), use the remote.
 - Moving the mouse over a control doesn't select it; click it.

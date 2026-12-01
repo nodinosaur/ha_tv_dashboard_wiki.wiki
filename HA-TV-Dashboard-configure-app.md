@@ -35,7 +35,7 @@ If it can't connect, the app says why, and what to try:
 | Nothing answered | Check the address and the port (usually `8123`), and that the TV and Home Assistant are on the same network |
 | Didn't answer in time | Is Home Assistant running? Is the port right? |
 | Can't find that name | Use Home Assistant's IP address instead |
-| Doesn't trust the certificate | Use `http://` if Home Assistant isn't set up for `https`, or install your certificate authority on the TV (**Settings → Security** on the TV) |
+| Doesn't trust the certificate | Use `http://` if Home Assistant isn't set up for `https`, or install your certificate authority on the TV, if your TV allows it (**Settings → Security**) |
 
 ### Step 2 · Sign in
 

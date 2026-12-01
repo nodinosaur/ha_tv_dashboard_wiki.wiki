@@ -23,7 +23,7 @@ Links such as `hatvdash://dashboard/<path>`, `hatvdash://cameras/<camera>` and `
 ### 🎮 Remote control and mouse
 
 - **Focus mode** for the dashboard: the arrows move from card to card, and OK selects. `Cursor` stays the default.
-- **A mouse** can click everywhere in the app; right-click is Back.
+- **A mouse** can click everywhere in the app; right-click is Back, in dialogs and Home Control too.
 
 [Remote control and mouse →](Remote-control-and-mouse)
 
