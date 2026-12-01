@@ -1,6 +1,6 @@
 ## 🕐 Show the time on the TV
 
-<p align="center"><img src="images/script-mqtt-time.png" alt="The time card on Google TV" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-time.png" alt="The time card on Google TV" width="640"></p>
 
 A small clock card over whatever you're watching. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt).
 

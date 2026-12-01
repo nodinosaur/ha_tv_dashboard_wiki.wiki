@@ -9,7 +9,7 @@ In the examples, replace `notify.mobile_app_<tv>` with your TV's notify action (
 ### Buttons
 
 <p align="center">
-  <img src="images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="600">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="420">
 </p>
 
 Add up to three buttons with `actions`. Each needs an `action` (the name your automation waits for) and a `title` (the text on the button).
@@ -37,7 +37,7 @@ Buttons work on these notification types:
 Notifications sent over MQTT can't have buttons.
 
 <p align="center">
-  <img src="images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="520">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="420">
 </p>
 
 **What you see on the TV:**
@@ -120,7 +120,7 @@ data:
 ```
 
 <p align="center">
-  <img src="images/tv/notification-click-to-open.jpg" alt="A camera notification with a white focus ring: Press OK to open the camera" width="520"><br>
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-click-to-open.jpg" alt="A camera notification with a white focus ring: Press OK to open the camera" width="420"><br>
   <em>The white ring shows that <kbd>OK</kbd> opens the camera</em>
 </p>
 

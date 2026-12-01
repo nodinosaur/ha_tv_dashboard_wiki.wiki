@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/showcase/feature-graphic.jpg" alt="HA TV Dashboard: Home Assistant on your TV" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/feature-graphic.jpg" alt="HA TV Dashboard: Home Assistant on your TV" width="820">
 </p>
 
 <p align="center">
@@ -15,8 +15,8 @@
 
 | | |
 | :---: | :---: |
-| <img src="images/showcase/02-dashboard.jpg" alt="A Home Assistant dashboard on the TV" width="400"><br>**Your dashboards, as you built them** | <img src="images/showcase/04-camera-popup.jpg" alt="A camera notification over a film" width="400"><br>**A camera over whatever you're watching** |
-| <img src="images/showcase/05-notifications.jpg" alt="Notifications over a film" width="400"><br>**Notifications from your automations** | <img src="images/showcase/01-home-control.jpg" alt="The Home Control panel over a film" width="400"><br>**Home Control: lights and cameras from the remote** |
+| <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/dashboard.jpg" alt="A Home Assistant dashboard on the TV" width="400"><br>**Your dashboards, as you built them** | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup.jpg" alt="A camera notification over a film" width="400"><br>**A camera over whatever you're watching** |
+| <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/notifications.jpg" alt="Notifications over a film" width="400"><br>**Notifications from your automations** | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/home-control.jpg" alt="The Home Control panel over a film" width="400"><br>**Home Control: lights and cameras from the remote** |
 
 ---
 

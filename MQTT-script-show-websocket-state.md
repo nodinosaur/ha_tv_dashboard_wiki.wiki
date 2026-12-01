@@ -1,6 +1,6 @@
 ## 🔌 Show the app's connection on the TV
 
-<p align="center"><img src="images/script-mqtt-websocket_state.png" alt="The connection card on the TV" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-websocket_state.png" alt="The connection card on the TV" width="640"></p>
 
 **For troubleshooting.** Shows whether the app's live connection to Home Assistant (its WebSocket) is up, and when its access token expires. If this card appears, Home Assistant reached the TV over MQTT; what it says tells you about the other connection. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt).
 

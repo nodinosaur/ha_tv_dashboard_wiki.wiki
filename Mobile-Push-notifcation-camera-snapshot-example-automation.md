@@ -3,7 +3,7 @@
 Show a camera on the TV when something happens: motion in the drive, the doorbell, a button on your dashboard.
 
 <p align="center">
-  <img src="images/showcase/04-camera-popup.jpg" alt="A camera pop-up over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup.jpg" alt="A camera pop-up over a film" width="820">
 </p>
 
 ### The simple way: live video

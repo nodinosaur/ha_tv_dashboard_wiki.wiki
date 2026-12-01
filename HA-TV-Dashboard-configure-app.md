@@ -13,7 +13,9 @@ We suggest a Home Assistant user just for the TV, called `Television` for exampl
 2. Select **Users** at the top, then **+ Add user**.
 3. Fill in the form. Turn **Local access only** on: the TV stays at home.
 
-![Adding a user in Home Assistant](images/setup-user-00.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/setup-user-00.png" alt="Adding a user in Home Assistant" width="380">
+</p>
 
 ### Step 1 · Connect
 
@@ -74,13 +76,13 @@ The app has three tabs: **Notifications**, **Dashboard** and **Cameras**.
 - **Hide the ones you don't use:** **Settings → App → Options → Tabs**. One tab always stays.
 
 <p align="center">
-  <img src="images/tv/settings-app-options.jpg" alt="Settings → App → Options: Allow analytics and Tabs" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-app-options.jpg" alt="Settings → App → Options: Allow analytics and Tabs" width="760">
 </p>
 
 ### Help on the TV
 
 | | |
 | :---: | :---: |
-| <img src="images/tv/settings-help-remote.jpg" alt="Settings → Help → Remote" width="380"> | <img src="images/tv/settings-help-notifications.jpg" alt="Settings → Help → Notifications, showing this TV's notify action" width="380"> |
+| <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-help-remote.jpg" alt="Settings → Help → Remote" width="380"> | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-help-notifications.jpg" alt="Settings → Help → Notifications, showing this TV's notify action" width="380"> |
 
 **Settings → Help** explains what the app can do and how to use it, in five tabs: Remote, Notifications, Home Control, Cameras and Automations. The examples use your own TV's notify action and dashboards, and its QR codes open the [video guides](https://www.youtube.com/@androidalliance8235) and [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) on your phone.

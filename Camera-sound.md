@@ -2,7 +2,7 @@
 
 _From version 2026.12.0 (156)._
 
-<p align="center"><img src="images/showcase/04-camera-popup-large.jpg" alt="A large camera pop-up over a film" width="820"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup-large.jpg" alt="A large camera pop-up over a film" width="820"></p>
 
 You can hear a camera on the TV, for example a camera in a baby's room, while the other cameras stay silent. Sound is off for every camera until you turn it on.
 
@@ -26,7 +26,7 @@ The remote's volume buttons still change the TV's own volume.
 
 
 <p align="center">
-  <img src="images/tv/settings-cameras-sound.jpg" alt="Settings → Cameras → Camera wall → Sound, with a camera on and its volume choices" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-cameras-sound.jpg" alt="Settings → Cameras → Camera wall → Sound, with a camera on and its volume choices" width="760">
 </p>
 
 Hidden cameras aren't listed. The cameras in Home Control are always silent.

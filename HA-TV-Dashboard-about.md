@@ -3,7 +3,7 @@
 **HA TV Dashboard** is the "unofficial official" Home Assistant app for Android TV. It puts your Home Assistant dashboards on the TV, pops up notifications and live cameras over whatever you're watching, and gives you a panel to control your home from the remote.
 
 <p align="center">
-  <img src="images/showcase/04-camera-popup.jpg" alt="A doorbell camera over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup.jpg" alt="A doorbell camera over a film" width="820">
 </p>
 
 ### What it does
@@ -41,8 +41,8 @@ Your settings and sign-in are kept if your TV moves from one edition to the othe
 
 | Device | |
 | :--- | :---: |
-| [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer) | <img src="images/google_tv_streamer.png" alt="Google TV Streamer" height="80"> |
-| [Chromecast with Google TV](https://www.androidpolice.com/chromecast-with-google-tv-hd-vs-4k/) | <img src="images/chromecast-with-google-tv.png" alt="Chromecast with Google TV" height="80"> |
+| [Google TV Streamer (4K)](https://store.google.com/product/google_tv_streamer) | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/google_tv_streamer.png" alt="Google TV Streamer" height="80"> |
+| [Chromecast with Google TV](https://www.androidpolice.com/chromecast-with-google-tv-hd-vs-4k/) | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/chromecast-with-google-tv.png" alt="Chromecast with Google TV" height="80"> |
 | NVIDIA Shield TV (Android 11) | |
 
 ### What you need in Home Assistant

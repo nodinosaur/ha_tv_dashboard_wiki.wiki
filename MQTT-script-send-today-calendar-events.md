@@ -1,6 +1,6 @@
 ## 📅 Show your next calendar event on the TV
 
-<p align="center"><img src="images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="640"></p>
 
 Shows your calendar's next event: its time, title and description. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt) and a calendar in Home Assistant, such as [Local Calendar](https://www.home-assistant.io/integrations/local_calendar) or Google Calendar.
 

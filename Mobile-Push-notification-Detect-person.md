@@ -3,7 +3,7 @@
 When your Google Nest doorbell sees a person, or someone rings, show the doorbell over whatever you're watching: Nest's own picture of the moment, then the live video.
 
 <p align="center">
-  <img src="images/showcase/04-camera-popup.jpg" alt="A doorbell pop-up over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup.jpg" alt="A doorbell pop-up over a film" width="820">
 </p>
 
 You'll need the **[Google Nest](https://www.home-assistant.io/integrations/nest/)** integration, and the [doorbell icon](Graphical-assets) saved in `/config/www/nest/` (optional).
@@ -94,7 +94,7 @@ max_exceeded: silent
 
 
 <p align="center">
-  <img src="images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="520">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-camera-buttons.jpg" alt="A camera notification with Unlock and Ignore buttons" width="420">
 </p>
 
 Add buttons, and the TV can unlock the door. See [Notification buttons](Mobile-Push-notification-actions) for the automation that waits for the press.

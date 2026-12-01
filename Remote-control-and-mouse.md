@@ -7,7 +7,7 @@ _From version 2026.12.0 (156)._
 There are two ways to use your Home Assistant dashboard with the remote. Choose one in **Settings → Dashboard → Settings → Remote control**. The change applies to the open dashboard straight away.
 
 <p align="center">
-  <img src="images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings → Remote control" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings → Remote control" width="760">
 </p>
 
 **Cursor** (the default, as before)

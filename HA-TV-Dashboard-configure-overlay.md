@@ -11,7 +11,7 @@ It's also needed by the [notification commands](Mobile-Push-notification-command
 Open **Settings → Permissions → Overlay**.
 
 <p align="center">
-  <img src="images/tv/settings-permissions-overlay.jpg" alt="Settings → Permissions → Overlay: Overlays are on" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-permissions-overlay.jpg" alt="Settings → Permissions → Overlay: Overlays are on" width="760">
 </p>
 
 ✅ **Overlays are on**: you're done.
@@ -19,7 +19,7 @@ Open **Settings → Permissions → Overlay**.
 If it's off, select it. Android opens its own **Allow display over other apps** screen: turn on **HA TV Dashboard**, then press <kbd>Back</kbd>. On a TV without that screen, the app shows the ADB steps below instead.
 
 <p align="center">
-  <img src="images/setup-overlay-03.png" alt="Android's Allow display over other apps screen" width="560">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/setup-overlay-03.png" alt="Android's Allow display over other apps screen" width="560">
 </p>
 
 ### No such screen on your TV? Use ADB

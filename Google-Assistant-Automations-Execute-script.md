@@ -12,10 +12,10 @@ For each script, make a routine started by a voice command, with an action that 
 
 | When I say… | Activate the scene | Shows on the TV |
 | :--- | :--- | :--- |
-| _"Tube status"_ | Send Transit by MQTT to TV | <img src="images/script-mqtt-tube-status.png" alt="Tube status card" width="260"> |
-| _"Weather"_ | Send Weather by MQTT to TV | <img src="images/script-mqtt-weather.png" alt="Weather card" width="260"> |
-| _"Show time"_ | Send Time by MQTT to TV | <img src="images/script-mqtt-time.png" alt="Time card" width="260"> |
-| _"Calendar"_ | Send Today Calendar Events by MQTT to TV | <img src="images/script-mqtt-calendar-event.png" alt="Calendar card" width="260"> |
+| _"Tube status"_ | Send Transit by MQTT to TV | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-tube-status.png" alt="Tube status card" width="260"> |
+| _"Weather"_ | Send Weather by MQTT to TV | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-weather.png" alt="Weather card" width="260"> |
+| _"Show time"_ | Send Time by MQTT to TV | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-time.png" alt="Time card" width="260"> |
+| _"Calendar"_ | Send Today Calendar Events by MQTT to TV | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-calendar-event.png" alt="Calendar card" width="260"> |
 
 > [!TIP]
 > Home Assistant's own [Assist](https://www.home-assistant.io/voice_control/) works too: expose the scripts to Assist, then say "Run Send Weather by MQTT to TV", or give each script a shorter alias.

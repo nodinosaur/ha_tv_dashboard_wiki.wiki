@@ -1,6 +1,6 @@
 ## ▶️ Dashboard buttons for the MQTT scripts
 
-<p align="center"><img src="images/layout-buttons.jpg" alt="Five buttons on a Home Assistant dashboard" width="360"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/layout-buttons.jpg" alt="Five buttons on a Home Assistant dashboard" width="360"></p>
 
 One press, one card on the TV. Add this to any dashboard: **✏️ Edit dashboard → + Add card → Manual**, paste and save.
 

@@ -9,7 +9,7 @@ Developer mode adds extra information to Settings and lets the app write a **log
 3. Only when we ask for a log: turn on **Enable log to file**.
 
 <p align="center">
-  <img src="images/tv/settings-app-developer.jpg" alt="Settings → App → Developer" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-app-developer.jpg" alt="Settings → App → Developer" width="760">
 </p>
 
 > [!WARNING]

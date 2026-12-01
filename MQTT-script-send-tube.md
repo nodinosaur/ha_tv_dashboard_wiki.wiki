@@ -1,6 +1,6 @@
 ## 🚇 Show the Tube status on the TV
 
-<p align="center"><img src="images/showcase/07-transit.jpg" alt="The Tube status card over a film" width="820"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/transit.jpg" alt="The Tube status card over a film" width="820"></p>
 
 Every London Underground line you choose, in its own colour, with its status. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt) and the **[London Underground](https://www.home-assistant.io/integrations/london_underground/)** integration.
 

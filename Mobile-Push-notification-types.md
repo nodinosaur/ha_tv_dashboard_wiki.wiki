@@ -16,7 +16,7 @@ Every card can also have [buttons](Mobile-Push-notification-actions), and the lo
 ### Info cards
 
 <p align="center">
-  <img src="images/showcase/05-notifications.jpg" alt="Three info cards over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/notifications.jpg" alt="Three info cards over a film" width="820">
 </p>
 
 A title and a message on a card, with a coloured stripe down its left side. `info`, `alert`, `status` and `warning` all use this card. Set its colours with `color` (the card) and `priority_color` (the stripe).
@@ -35,7 +35,7 @@ data:
 ```
 
 <p align="center">
-  <img src="images/tv/notification-info.jpg" alt="An info card: Washing machine, The cycle has finished" width="420"><br>
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info.jpg" alt="An info card: Washing machine, The cycle has finished" width="300"><br>
   <em>With no colours set</em>
 </p>
 
@@ -44,14 +44,14 @@ data:
 Emojis work in the title and message, and make a card easy to read from the sofa.
 
 <p align="center">
-  <img src="images/tv/notification-info-emoji.jpg" alt="An info card: Passive cooling active. Home cools passively, battery 100%, 2.49 kW" width="560">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info-emoji.jpg" alt="An info card: Passive cooling active. Home cools passively, battery 100%, 2.49 kW" width="460">
 </p>
 
 ```yaml
 action: notify.mobile_app_<tv>
 data:
   title: Passive cooling active
-  message: Home cools passively • 🔋 100% • ⚡️ 2.49 kW
+  message: Home cools passively • 🔋 100% • ⚡️ 2.49 Kw
   data:
     notif_type: info
     config:
@@ -101,7 +101,7 @@ Then close it once the door is opened, with [`clear_notification`](Mobile-Push-n
 <summary><b>A warning that stays until you've seen it</b></summary>
 
 <p align="center">
-  <img src="images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="600">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-buttons.jpg" alt="A Garage notification with two buttons, Close it and Leave it" width="420">
 </p>
 
 ```yaml
@@ -140,7 +140,7 @@ The buttons need an automation that waits for them: see [Notification buttons](M
 ### Camera
 
 <p align="center">
-  <img src="images/showcase/04-camera-popup.jpg" alt="A camera pop-up over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup.jpg" alt="A camera pop-up over a film" width="820">
 </p>
 
 Live video from a Home Assistant camera, with a title and message under it. Leave out `notif_type` (or use `stream`, which isn't kept in the notification history).
@@ -170,7 +170,7 @@ data:
 | `audio: true` | Play the camera's [sound](Camera-sound) |
 
 <p align="center">
-  <img src="images/showcase/04-camera-popup-large.jpg" alt="A large camera pop-up over a film" width="640"><br>
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup-large.jpg" alt="A large camera pop-up over a film" width="640"><br>
   <em><code>width: 480</code></em>
 </p>
 
@@ -181,7 +181,7 @@ Full automations: [Camera snapshot](Mobile-Push-notifcation-camera-snapshot-exam
 ### Image
 
 <p align="center">
-  <img src="images/tv/notification-image.jpg" alt="A camera picture at the bottom left of the TV" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-image.jpg" alt="A camera picture at the bottom left of the TV" width="760">
 </p>
 
 A picture on its own, such as a weather map, a chart or a camera snapshot. `message` can be empty.
@@ -212,7 +212,7 @@ Ready-made cards that read your Home Assistant sensors. They're also available o
 
 #### 🌤️ Weather
 
-<p align="center"><img src="images/tv/notification-weather.jpg" alt="The weather card at the bottom right, over the app's Notifications tab" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-weather.jpg" alt="The weather card at the bottom right, over the app's Notifications tab" width="760"></p>
 
 Change `weather.home` to your weather entity, such as `weather.forecast_home`.
 
@@ -234,7 +234,7 @@ data:
 
 #### 🕐 Time
 
-<p align="center"><img src="images/script-mqtt-time.png" alt="The time card on Google TV" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-time.png" alt="The time card on Google TV" width="560"></p>
 
 ```yaml
 action: notify.mobile_app_<tv>
@@ -249,7 +249,7 @@ data:
 
 #### 🚇 Transit
 
-<p align="center"><img src="images/showcase/07-transit.jpg" alt="The Tube status card over a film" width="820"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/transit.jpg" alt="The Tube status card over a film" width="820"></p>
 
 One row per line, each with its colour and status. `group` adds one row for "all the others".
 
@@ -278,7 +278,7 @@ The [Tube status script](MQTT-script-send-tube) has every London Underground lin
 
 #### 📅 Calendar
 
-<p align="center"><img src="images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="560"></p>
 
 Your calendar's next event. Change `calendar.home` to yours.
 

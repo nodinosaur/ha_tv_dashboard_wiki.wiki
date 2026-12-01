@@ -1,6 +1,6 @@
 ## 🌤️ Show the weather on the TV
 
-<p align="center"><img src="images/script-mqtt-weather.png" alt="The weather card on Google TV" width="640"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/script-mqtt-weather.png" alt="The weather card on Google TV" width="640"></p>
 
 The temperature and conditions, with a day or night icon from the [Sun](https://www.home-assistant.io/integrations/sun) integration. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt) and a weather integration, such as [Met.no](https://www.home-assistant.io/integrations/met) or the [Met Office](https://www.home-assistant.io/integrations/metoffice).
 

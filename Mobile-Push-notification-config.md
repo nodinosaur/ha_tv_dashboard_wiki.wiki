@@ -6,7 +6,7 @@ Home Assistant sends notifications to the TV through the **Mobile App** integrat
 > Not sure of yours? On the TV, **Settings → Help → Notifications** shows it. Or in Home Assistant, open **Developer tools → Actions** and type `notify.mobile_app_`.
 
 <p align="center">
-  <img src="images/tv/settings-help-notifications.jpg" alt="Settings → Help → Notifications shows this TV's notify action" width="640">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-help-notifications.jpg" alt="Settings → Help → Notifications shows this TV's notify action" width="640">
 </p>
 
 In the examples on this wiki, replace `notify.mobile_app_<tv>` with yours.
@@ -30,7 +30,7 @@ data:
 A card appears at the bottom right of the TV, over whatever is playing, for 8 seconds:
 
 <p align="center">
-  <img src="images/tv/notification-info.jpg" alt="An info card on the TV" width="420">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info.jpg" alt="An info card on the TV" width="300">
 </p>
 
 > [!IMPORTANT]

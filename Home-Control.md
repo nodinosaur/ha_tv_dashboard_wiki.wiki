@@ -3,7 +3,7 @@
 **A panel over whatever you're watching**, to switch lights, run scenes and scripts, check a camera and see who's home, without leaving the app you're in. Press one button on your remote and it slides in; press Back and it's gone.
 
 <p align="center">
-  <img src="images/showcase/01-home-control.jpg" alt="The Home Control panel over a film" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/home-control.jpg" alt="The Home Control panel over a film" width="820">
 </p>
 
 ### How it works
@@ -15,7 +15,7 @@ Home Control uses Android's **accessibility service** to hear one button on your
 On the TV: **Settings → Permissions → Home Control**. The page shows the three setup steps and ticks each one off as you go.
 
 <p align="center">
-  <img src="images/tv/settings-permissions-home-control.jpg" alt="Settings → Permissions → Home Control, with all three steps ticked" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-permissions-home-control.jpg" alt="Settings → Permissions → Home Control, with all three steps ticked" width="760">
 </p>
 
 Switch on the accessibility service when Android asks. On some TVs, Android sends you to its own **Settings → System → Accessibility** screen instead: find **HA TV Dashboard** there and turn it on.

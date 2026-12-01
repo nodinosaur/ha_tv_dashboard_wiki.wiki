@@ -1,7 +1,7 @@
 ## 🖥️ Show your dashboard
 
 <p align="center">
-  <img src="images/showcase/02-dashboard.jpg" alt="A Home Assistant dashboard on the TV" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/dashboard.jpg" alt="A Home Assistant dashboard on the TV" width="820">
 </p>
 
 Any Home Assistant dashboard can be the **Dashboard** tab. Build it in Home Assistant as you would for a tablet, then tell the app its path.
@@ -22,7 +22,7 @@ Don't enter the server's address: the app already has it from when you signed in
 Open **Settings → Dashboard** and select **Add dashboard**. Give it a name and enter its path.
 
 <p align="center">
-  <img src="images/tv/settings-dashboard.jpg" alt="Settings → Dashboard" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-dashboard.jpg" alt="Settings → Dashboard" width="760">
 </p>
 
 Add as many as you like. In the list:
@@ -64,7 +64,7 @@ kiosk_mode:
 In **Settings → Dashboard → Settings → Remote control**, choose how the remote works on your dashboard:
 
 <p align="center">
-  <img src="images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings: Style Zoom and Remote control" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings: Style Zoom and Remote control" width="760">
 </p>
 
 | | **Cursor** (the default) | **Focus** |

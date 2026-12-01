@@ -14,7 +14,7 @@ You'll need an MQTT broker, such as the [Mosquitto add-on](https://github.com/ho
 3. Turn on **Enable MQTT Client**.
 
 <p align="center">
-  <img src="images/tv/settings-mqtt-broker.jpg" alt="Settings → MQTT → Settings i." width="760">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-mqtt-broker.jpg" alt="Settings → MQTT → Settings i." width="760">
 </p>
 
 Changes take effect as soon as you save them; there's no need to restart the app.
@@ -31,7 +31,7 @@ Changes take effect as soon as you save them; there's no need to restart the app
 
 | | |
 | :---: | :---: |
-| <img src="images/tv/settings-mqtt-topics.jpg" alt="Settings ii.: Base Topic and Client Id" width="380"> | <img src="images/tv/settings-mqtt-discover.jpg" alt="Discover: MQTT discovery" width="380"> |
+| <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-mqtt-topics.jpg" alt="Settings ii.: Base Topic and Client Id" width="380"> | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-mqtt-discover.jpg" alt="Discover: MQTT discovery" width="380"> |
 | **Settings ii.** | **Discover** |
 
 > [!NOTE]
