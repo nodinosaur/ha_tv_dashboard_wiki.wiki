@@ -6,6 +6,10 @@ _From version 2026.12.0 (156)._
 
 There are two ways to use your Home Assistant dashboard with the remote. Choose one in **Settings → Dashboard → Settings → Remote control**. The change applies to the open dashboard straight away.
 
+<p align="center">
+  <img src="images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings → Remote control" width="760">
+</p>
+
 **Cursor** (the default, as before)
 - The D-pad moves an on-screen pointer, and OK taps whatever is under it.
 - Push the pointer against an edge of the screen to scroll. It scrolls whatever is under the pointer, so Home Assistant's settings pages and long lists inside dialogs scroll too.

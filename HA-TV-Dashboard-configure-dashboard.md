@@ -63,6 +63,10 @@ kiosk_mode:
 
 In **Settings → Dashboard → Settings → Remote control**, choose how the remote works on your dashboard:
 
+<p align="center">
+  <img src="images/tv/settings-dashboard-remote-control.jpg" alt="Settings → Dashboard → Settings: Style Zoom and Remote control" width="760">
+</p>
+
 | | **Cursor** (the default) | **Focus** |
 | :--- | :--- | :--- |
 | The arrows | Move an on-screen pointer | Move from card to card |

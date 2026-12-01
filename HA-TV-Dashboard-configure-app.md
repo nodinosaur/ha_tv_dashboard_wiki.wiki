@@ -67,6 +67,14 @@ The app has three tabs: **Notifications**, **Dashboard** and **Cameras**.
 - **Change their order:** hold <kbd>OK</kbd> on a tab until arrows appear beside it, move it with <kbd>◀</kbd> <kbd>▶</kbd>, then press <kbd>OK</kbd> or <kbd>Back</kbd>.
 - **Hide the ones you don't use:** **Settings → App → Options → Tabs**. One tab always stays.
 
+<p align="center">
+  <img src="images/tv/settings-app-options.jpg" alt="Settings → App → Options: Allow analytics and Tabs" width="760">
+</p>
+
 ### Help on the TV
+
+| | |
+| :---: | :---: |
+| <img src="images/tv/settings-help-remote.jpg" alt="Settings → Help → Remote" width="380"> | <img src="images/tv/settings-help-notifications.jpg" alt="Settings → Help → Notifications, showing this TV's notify action" width="380"> |
 
 **Settings → Help** explains what the app can do and how to use it, in five tabs: Remote, Notifications, Home Control, Cameras and Automations. The examples use your own TV's notify action and dashboards, and its QR codes open the [video guides](https://www.youtube.com/@androidalliance8235) and [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) on your phone.

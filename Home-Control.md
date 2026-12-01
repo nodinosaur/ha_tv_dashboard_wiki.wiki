@@ -14,6 +14,10 @@ Home Control uses Android's **accessibility service** to hear one button on your
 
 On the TV: **Settings → Permissions → Home Control**. The page shows the three setup steps and ticks each one off as you go.
 
+<p align="center">
+  <img src="images/tv/settings-permissions-home-control.jpg" alt="Settings → Permissions → Home Control, with all three steps ticked" width="760">
+</p>
+
 Switch on the accessibility service when Android asks. On some TVs, Android sends you to its own **Settings → System → Accessibility** screen instead: find **HA TV Dashboard** there and turn it on.
 
 > [!TIP]

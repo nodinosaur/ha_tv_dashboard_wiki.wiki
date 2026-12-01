@@ -24,6 +24,11 @@ The remote's volume buttons still change the TV's own volume.
 
 **In Settings:** go to **Settings → Cameras → Camera wall** and scroll to `Sound` at the end. Each camera has its own switch. When a camera's sound is on, choose its volume under the switch: 20%, 40%, 60%, 80% or 100%. This is the camera's own level; 100% leaves it to the TV's volume.
 
+
+<p align="center">
+  <img src="images/tv/settings-cameras-sound.jpg" alt="Settings → Cameras → Camera wall → Sound, with a camera on and its volume choices" width="760">
+</p>
+
 Hidden cameras aren't listed. The cameras in Home Control are always silent.
 
 > [!TIP]

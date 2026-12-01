@@ -9,21 +9,30 @@ You'll need an MQTT broker, such as the [Mosquitto add-on](https://github.com/ho
 
 ### Set it up on the TV
 
-1. Open **Settings → MQTT** and select **Add MQTT Config**.
+1. Open **Settings → MQTT**. On the **Settings i.** tab, select **Add** under **Broker Address**.
 2. Enter your broker's address, with its protocol and port, for example `http://192.168.1.10:1883`. The username and password are optional.
 3. Turn on **Enable MQTT Client**.
 
+<p align="center">
+  <img src="images/tv/settings-mqtt-broker.jpg" alt="Settings → MQTT → Settings i." width="760">
+</p>
+
 Changes take effect as soon as you save them; there's no need to restart the app.
 
-| Setting | Default | What it's for |
+| Setting (tab) | Default | What it's for |
 | :--- | :--- | :--- |
-| **Base Topic** | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection` |
-| **Client Id** | `tv_dashboard` | Give each TV its own, and its own base topic, if you have more than one |
-| **Enable MQTT Discovery** | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
-| **Discovery Base Topic** | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
-| **Discovery Display Name** | `TV Dashboard` | The device's name in Home Assistant |
-| **EnableSSL/TLS Connection** | off | Connects on port 8883 with TLS |
-| **MQTT Version** | | Match your broker |
+| **Base Topic** (Settings ii.) | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection` |
+| **Client Id** (Settings ii.) | `tv_dashboard` | Give each TV its own, and its own base topic, if you have more than one |
+| **Enable MQTT Discovery** (Discover) | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
+| **Discovery Base Topic** (Discover) | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
+| **Discovery Display Name** (Discover) | `TV Dashboard` | The device's name in Home Assistant |
+| **EnableSSL/TLS Connection** (Version) | off | Connects on port 8883 with TLS |
+| **MQTT Version** (Version) | | Match your broker |
+
+| | |
+| :---: | :---: |
+| <img src="images/tv/settings-mqtt-topics.jpg" alt="Settings ii.: Base Topic and Client Id" width="380"> | <img src="images/tv/settings-mqtt-discover.jpg" alt="Discover: MQTT discovery" width="380"> |
+| **Settings ii.** | **Discover** |
 
 > [!NOTE]
 > With the defaults, everything below publishes to **`tv/dashboard/command`**.

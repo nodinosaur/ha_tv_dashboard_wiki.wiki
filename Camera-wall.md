@@ -25,6 +25,10 @@ Some tiles play live video; the rest show a picture that refreshes every 10 seco
 
 ### Settings → Cameras → Camera wall
 
+<p align="center">
+  <img src="images/tv/settings-cameras-wall.jpg" alt="Settings → Cameras → Camera wall" width="760">
+</p>
+
 | Setting | What it does |
 | :--- | :--- |
 | **The list of cameras** | **Add camera**, **Move up**, **Move down** and **Remove** set what's on the wall, in order |
@@ -34,6 +38,10 @@ Some tiles play live video; the rest show a picture that refreshes every 10 seco
 | **Sound** | A switch and a volume for each camera. See [Camera sound](Camera-sound) |
 
 ### A camera that plays slowly, or not at all?
+
+<p align="center">
+  <img src="images/tv/settings-cameras-feeds.jpg" alt="Settings → Cameras → Feeds" width="760">
+</p>
 
 **Settings → Cameras → Feeds** lets you give a camera its own stream address, such as an RTSP address from the camera itself or a [go2rtc](https://github.com/AlexxIT/go2rtc) link, when Home Assistant's stream is slow or doesn't play.
 
