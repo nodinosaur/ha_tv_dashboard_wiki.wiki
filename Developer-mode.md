@@ -1,26 +1,16 @@
-### Configure Developer mode
+## 🧑‍💻 Developer mode
 
-Navigate to settings.
+Developer mode adds extra information to Settings and lets the app write a **log file**, which helps us find out what went wrong when you [report an issue](How-to-report-issues).
 
-![Step one](images/setup-overlay-01.png)
+### Turn it on
 
-Navigate to `App Config` and `Developer`.
+1. Open **Settings → App → Developer**.
+2. Turn on **Enable developer mode**. Settings now shows extra details about the app and its connection.
+3. Only when we ask for a log: turn on **Enable log to file**.
 
-![Step two](images/enable-developer-mode-01.png)
+> [!WARNING]
+> **Turn the log off when you're done.** The file grows large, and a damaged file can crash the app. Turning **Enable log to file** off and restarting the app deletes the file. If it doesn't, delete it yourself from `Documents/HATVDash/` on the TV.
 
-Enable Developer mode
+### Where's the log?
 
-![Step three](images/enable-developer-mode-02.png)
-
-CAUTION: Only enable `log to file` if you are a are trying to debug any errors. The file can become very large over time.
-Disabling `log to file` and completely restarting the app will delete the log file.
-
-![Step four](images/enable-developer-mode-03.png)
-
-If you have enabled `developer mode` then you will see some additional options and information in the settings panel.
-
-![Step five](images/enable-developer-mode-04.png)
-
-You will find the log file under `sdcard/HATVDash/app_logs.txt`.
-
-![Step six](images/enable-developer-mode-05.png)
+`/sdcard/Documents/HATVDash/app_logs.txt` on the TV. [How to get logs](How-to-get-logs) shows how to copy it to your computer.

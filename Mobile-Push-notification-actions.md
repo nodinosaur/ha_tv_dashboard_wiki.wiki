@@ -1,10 +1,10 @@
-## Notification buttons and click to open
+## 🔘 Notification buttons and click to open
 
 _From version 2026.12.0 (156)._
 
 A notification on the TV can have buttons, as actionable notifications on a phone do. Press one with the remote and Home Assistant gets the same event a phone sends, so one automation works on both. A notification can also open a camera or a dashboard in the app when you press OK on it.
 
-In the examples, replace `notify.mobile_app_<tv>` with your TV's notify action (`Developer tools` → `Actions`, type `notify.mobile_app_`).
+In the examples, replace `notify.mobile_app_<tv>` with your TV's notify action (**Developer tools → Actions**, type `notify.mobile_app_`).
 
 ### Buttons
 
@@ -81,7 +81,7 @@ actions:
 mode: single
 ```
 
-You can check what the TV sends in Home Assistant: `Developer tools` → `Events`, listen to `mobile_app_notification_action`, then press a button on the TV.
+You can check what the TV sends in Home Assistant: **Developer tools → Events**, listen to `mobile_app_notification_action`, then press a button on the TV.
 
 **When a notification with buttons is closed without a press**, by Back or its timer, the TV fires `mobile_app_notification_cleared` with the same fields, without `action`. Notifications without buttons send nothing.
 

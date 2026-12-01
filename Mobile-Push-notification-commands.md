@@ -1,4 +1,4 @@
-## Notification commands
+## 🎬 Notification commands
 
 _From version 2026.12.0 (156)._
 
@@ -6,7 +6,7 @@ A notification command makes the TV do something: open an app, pause what's play
 
 The commands use the same `message` values and `data` keys as the official Home Assistant companion app (see its [Notification Commands](https://companion.home-assistant.io/docs/notifications/notification-commands) page), so one automation can drive a phone and the TV.
 
-In every example below, replace `notify.mobile_app_<tv>` with your TV's notify action. You'll find it in Home Assistant under `Developer tools` → `Actions`: type `notify.mobile_app_` and pick your TV.
+In every example below, replace `notify.mobile_app_<tv>` with your TV's notify action. You'll find it in Home Assistant under **Developer tools → Actions**: type `notify.mobile_app_` and pick your TV.
 
 ### Before you start
 
@@ -86,7 +86,7 @@ mode: single
 
 Android only lets an app control another app's playback if it has **Notification access**. HA TV Dashboard doesn't read your notifications; Android simply ties the two together.
 
-**On a TV that has the screen:** on the TV, open `Settings` → `Apps` → `Special app access` → `Notification access`, and turn on `HA TV Dashboard`. The menu names can differ a little between TVs. The first time you send `command_media` without access, the app tries to open this screen for you.
+**On a TV that has the screen:** on the TV, open **Settings → Apps → Special app access → Notification access**, and turn on `HA TV Dashboard`. The menu names can differ a little between TVs. The first time you send `command_media` without access, the app tries to open this screen for you.
 
 **On a TV without the screen**, such as the NVIDIA Shield on Android 11 (checked 2026-12-01), the only way to turn it on is with an ADB command. Turn on `USB debugging` (see [Developer mode](Developer-mode)), connect from a computer, then run:
 
@@ -135,7 +135,7 @@ Brings HA TV Dashboard to the front and opens a Home Assistant page in it.
 | :---- | :----- | :------- |
 | `command` | The page's path, the part of its address after `:8123`, for example `/history` or `/lovelace/cameras`. One or two parts. Leave it out to open your chosen dashboard | ✓ |
 
-A dashboard you saved in `Settings` → `Dashboard` becomes the chosen one. Any other page opens once; the app goes back to your chosen dashboard when it restarts. The same rules apply to [links that open the app](Open-the-app-from-Home-Assistant).
+A dashboard you saved in **Settings → Dashboard** becomes the chosen one. Any other page opens once; the app goes back to your chosen dashboard when it restarts. The same rules apply to [links that open the app](Open-the-app-from-Home-Assistant).
 
 ```yaml
 alias: Show the energy dashboard on the TV

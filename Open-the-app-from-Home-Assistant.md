@@ -1,4 +1,4 @@
-## Open the app from Home Assistant
+## 🔗 Open the app from Home Assistant
 
 _From version 2026.12.0 (156)._
 
@@ -98,7 +98,7 @@ From a computer: `adb shell am start -a android.intent.action.VIEW -d hatvdash:/
 
 ### Other ways
 
-- `Settings` → `Help` on the TV lists these links, with your own dashboards filled in.
+- **Settings → Help** on the TV lists these links, with your own dashboards filled in.
 - The [`command_webview` notification command](Mobile-Push-notification-commands#command_webview-open-a-dashboard) also opens a dashboard, with no Android TV Remote integration or ADB needed.
 
 ### See also

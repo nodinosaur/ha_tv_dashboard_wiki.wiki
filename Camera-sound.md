@@ -1,6 +1,8 @@
-## Camera sound
+## 🔊 Camera sound
 
 _From version 2026.12.0 (156)._
+
+<p align="center"><img src="images/showcase/04-camera-popup-large.jpg" alt="A large camera pop-up over a film" width="820"></p>
 
 You can hear a camera on the TV, for example a camera in a baby's room, while the other cameras stay silent. Sound is off for every camera until you turn it on.
 
@@ -20,7 +22,7 @@ The remote's volume buttons still change the TV's own volume.
 
 **From the camera:** select a camera so it fills the screen, then press Down to reach the speaker button at its bottom right. Press OK to turn its sound on or off. A crossed-out speaker means the camera is silent. Press Up to go back to the camera.
 
-**In Settings:** go to `Settings` → `Cameras` → `Camera wall` and scroll to `Sound` at the end. Each camera has its own switch. When a camera's sound is on, choose its volume under the switch: 20%, 40%, 60%, 80% or 100%. This is the camera's own level; 100% leaves it to the TV's volume.
+**In Settings:** go to **Settings → Cameras → Camera wall** and scroll to `Sound` at the end. Each camera has its own switch. When a camera's sound is on, choose its volume under the switch: 20%, 40%, 60%, 80% or 100%. This is the camera's own level; 100% leaves it to the TV's volume.
 
 Hidden cameras aren't listed. The cameras in Home Control are always silent.
 
@@ -57,7 +59,7 @@ While the notification is heard, other apps' sound is turned down. If a camera o
 
 ### Example: a baby monitor
 
-1. On the TV, in `Settings` → `Cameras` → `Camera wall` → `Sound`, turn on the nursery camera and pick a volume. Now, whenever you open that camera on its own, you hear it.
+1. On the TV, in **Settings → Cameras → Camera wall → Sound**, turn on the nursery camera and pick a volume. Now, whenever you open that camera on its own, you hear it.
 2. To hear it without opening Cameras, send a camera notification with sound when the room gets noisy. This example uses a sound sensor, `binary_sensor.nursery_sound`; use whatever your camera or a microphone integration gives you.
 
 ```yaml

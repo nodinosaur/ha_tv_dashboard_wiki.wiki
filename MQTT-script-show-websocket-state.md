@@ -1,27 +1,23 @@
-### Send (notify) WebSocket connection state to TV
+## 🔌 Show the app's connection on the TV
 
-![Select Home Assistant Instance](images/script-mqtt-websocket_state.png)
+<p align="center"><img src="images/script-mqtt-websocket_state.png" alt="The connection card on the TV" width="640"></p>
 
-This is *optional* and used for debugging purposes.
+**For troubleshooting.** Shows whether the app's live connection to Home Assistant (its WebSocket) is up, and when its access token expires. If this card appears, Home Assistant reached the TV over MQTT; what it says tells you about the other connection. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt).
 
-To add this create a new script, navigate as follows:
-
-`Settings` → `Automations & Scenes` → `Scripts` → `+ Add Script` → `Create new script` → `Overflow menu (3 dots)` → `Edit in YAML`
+Add it in **Settings → Automations & scenes → Scripts → + Add script → Create new script**, then ⋮ → **Edit in YAML**, paste and save:
 
 ```yaml
 alias: Send Websocket state by MQTT to TV
-sequence:
-  - service: mqtt.publish
-    data:
-      qos: 0
-      retain: false
-      topic: tv/dashboard/command
-      payload_template: |-
-        websocket:
-          local: {{ states("sensor.time") }} 
+icon: mdi:connection
 mode: single
-icon: hass:connection
+sequence:
+  - action: mqtt.publish
+    data:
+      topic: tv/dashboard/command
+      payload: |-
+        websocket:
+          local: "{{ now().strftime('%H:%M:%S') }}"
 ```
 
-#### Additional info:
-- Call the script from a button as shown [here](layout-MQTT-script-buttons)
+> [!TIP]
+> The **connection ring** beside the clock at the top of the app shows the same thing at a glance: select it for the details and a **Reconnect** button.

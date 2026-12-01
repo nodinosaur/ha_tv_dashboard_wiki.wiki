@@ -1,45 +1,53 @@
+## 🪵 How to get logs
 
-### How to get Logs:
+When something goes wrong, logs show us what the app was doing. There are two kinds, and the more you can send, the quicker we can help.
 
+| Log | What it is | You need |
+| :--- | :--- | :--- |
+| 📄 **App log** | The app's own log file | The TV only (and ADB to copy it off) |
+| 🤖 **System log** (`logcat`) | Everything Android logged, including crashes | A computer with [ADB](https://developer.android.com/tools/adb) |
 
+### 1️⃣ Turn on the app log
 
-**1.** If you open the app, go to `Settings` => `App Config` => `Developer Mode` and `enable` and  then `Enable Log to file`. See [Developer mode](Developer-mode) for visual directions.
+On the TV, **Settings → App → Developer**: turn on **Enable developer mode**, then **Enable log to file**. See [Developer mode](Developer-mode).
 
-**2.** **_Read the notice!_** Logs will get big if you don't switch them off.
-  -  On some systems you will need to force stop and restart the app for the app logs to start working, confirm with point 4 below.
+> [!NOTE]
+> On some TVs the log only starts after the app restarts. Force stop it (**TV Settings → Apps → HA TV Dashboard → Force stop**) and open it again.
 
-**3.** If you know how to use ADB to connect to the device from your computer, then grab system logs by opening a terminal on your computer, connect to the device and download logs by typing:
+### 2️⃣ Connect your computer to the TV
 
-_replace the IP address below with your devices IP, the second line will confirm if you're connected:_ 
-```
-adb connect 192.168.10.50
+Turn on **USB debugging** or **Network debugging** in the TV's **Developer options**, then on your computer (replace the address with your TV's):
+
+```bash
+adb connect 192.168.1.50
 adb devices
 ```
 
-the following line will save adb logs to a file on your computer in the current terminal window directory
-```
-adb logcat > deviceLogs.txt
-```
+The second command should list your TV. The first time, the TV asks you to allow the computer.
 
-You can then start your logging session.
+### 3️⃣ Record the system log while it goes wrong
 
-Once you have gone through the steps to replicate the issue, then click back into the Terminal window and stop the logging by pressing `control + c`
+Start recording, then do whatever makes the problem happen on the TV:
 
-**4.** Then using adb find the apps developer logs and get the current directory.
-```
-adb shell
-cd /sdcard/Documents/HATVDash
-ls
-pwd
-```
-hopefully you will see `app_logs.txt`then pull that to your computer, on your computer open another terminal window and type:
-
-```
-adb pull /sdcard/Documents/HATVDash/apps_log.txt .
+```bash
+adb logcat > tv-logs.txt
 ```
 
-**5.** Disable logging in `Enable Log to file`.
+When you're done, press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop. `tv-logs.txt` is in the folder your terminal is in.
 
+### 4️⃣ Copy the app log
 
-When you get a chance, could you take a picture of this page so we can see some details about the device (possibly you can confirm if it is accurate)?
-`Settings` => `About` => `Device`
+```bash
+adb pull /sdcard/Documents/HATVDash/app_logs.txt .
+```
+
+### 5️⃣ Turn the app log off
+
+**Settings → App → Developer → Enable log to file**: off. Then restart the app to delete the file.
+
+### 6️⃣ Send them
+
+[Email us](How-to-report-issues) both files, what you did, and what you expected. A photo of **Settings → About → Device** helps too: it shows the TV, Android version and app version.
+
+> [!CAUTION]
+> Logs can contain your Home Assistant address and entity names. Tokens and passwords are masked, but have a look before you post a log anywhere public.

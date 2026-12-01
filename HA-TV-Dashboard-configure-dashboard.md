@@ -1,40 +1,52 @@
-### Configure Dashboard links
+## 🖥️ Show your dashboard
 
-Navigate to settings.
+<p align="center">
+  <img src="images/showcase/02-dashboard.jpg" alt="A Home Assistant dashboard on the TV" width="820">
+</p>
 
-![Step one](images/setup-overlay-01.png)
+Any Home Assistant dashboard can be the **Dashboard** tab. Build it in Home Assistant as you would for a tablet, then tell the app its path.
 
-Navigated to `Dashboard` and `Add Dashboard`.
+### 1️⃣ Find your dashboard's path
 
-![Select Home Assistant Instance](images/add-dashboard-01.png)
+Open the dashboard in a browser. The path is the part of the address after the port:
 
-Enter a name for the Dashboard and the path. 
-Do not enter the host address IP as this is set during first run configuration.
-Repeat this for any other Dashboards you wish to add.
+| Address in your browser | Path to enter |
+| :--- | :--- |
+| `http://homeassistant.local:8123/dashboard-television/0` | `/dashboard-television/0` |
+| `http://192.168.1.10:8123/lovelace/living-room` | `/lovelace/living-room` |
 
-![Select Home Assistant Instance](images/add-dashboard-02.png)
+Don't enter the server's address: the app already has it from when you signed in.
 
-Only one Dashboard is available in the main navigation. But you can add more than one Dashboard address. Select which one you want to use from the available list.
+### 2️⃣ Add it on the TV
 
-![Select Home Assistant Instance](images/add-dashboard-03.png)
+Open **Settings → Dashboard** and select **Add dashboard**. Give it a name and enter its path.
 
-### Remote control: Cursor or Focus
+<p align="center">
+  <img src="images/tv/settings-dashboard.jpg" alt="Settings → Dashboard" width="760">
+</p>
 
-From version 2026.12.0, you can move around your dashboard without the on-screen pointer. In `Settings` → `Dashboard` → `Settings`, set `Remote control` to `Focus`, and the arrows move from card to card. `Cursor` stays the default. See [Remote control and mouse](Remote-control-and-mouse).
+Add as many as you like. In the list:
 
-### Opening a dashboard from Home Assistant
+| Icon | Does |
+| :---: | :--- |
+| 👁️ | Shows this dashboard on the Dashboard tab |
+| ⬆️ ⬇️ | Changes the order |
+| 🗑️ | Removes it |
 
-From version 2026.12.0, an automation can open any dashboard in the app by its path. See [Open the app from Home Assistant](Open-the-app-from-Home-Assistant).
+You can also switch dashboards from **Quick Settings**, the button at the top right of the main screen.
 
-### Kiosk mode
-It is recommended that you configure your TV dashboard to use [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode/blob/master/README.md) which can be installed via [HACS](https://hacs.xyz/).
-Once installed then:
-- On your computer, go to the dashboard, 
-- Press the pencil icon (edit), 
-- Press the overflow menu (_the three dots on the top right_), 
-- Then choose `Raw configutation editor`
-- Paste the follow at the top of the configuration:
-```
+### 3️⃣ Hide Home Assistant's header and sidebar (kiosk mode)
+
+On a TV the dashboard looks best full screen. Add `?kiosk` to the end of the path, for example `/dashboard-television/0?kiosk`, and install **[Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)** from [HACS](https://hacs.xyz/).
+
+<details>
+<summary><b>Set up Kiosk Mode</b></summary>
+
+1. On your computer, open the dashboard and select ✏️ **Edit dashboard**.
+2. Open the ⋮ menu at the top right and choose **Raw configuration editor**.
+3. Paste this at the top and **Save**:
+
+```yaml
 kiosk_mode:
   non_admin_settings:
     kiosk: true
@@ -42,8 +54,27 @@ kiosk_mode:
     hide_sidebar: true
     ignore_entity_settings: true
 ```
-- save the changes
-- when adding you dashboard path append `?kiosk` to the end, so for example:
-  - `dashboard-television/0` 
-  becomes 
-  - `dashboard-television/0?kiosk`
+
+`non_admin_settings` applies it only to users who aren't administrators, such as the [TV's own user](HA-TV-Dashboard-configure-app#before-you-start-a-user-for-the-tv), so you can still edit the dashboard from your computer.
+
+</details>
+
+### 🎮 Moving around: Cursor or Focus
+
+In **Settings → Dashboard → Settings → Remote control**, choose how the remote works on your dashboard:
+
+| | **Cursor** (the default) | **Focus** |
+| :--- | :--- | :--- |
+| The arrows | Move an on-screen pointer | Move from card to card |
+| <kbd>OK</kbd> | Taps where the pointer is | Selects the card |
+| Scrolling | Push the pointer against the edge | Follows the selected card |
+| Hold actions | ✅ | ❌ (use a mouse) |
+
+More in [Remote control and mouse](Remote-control-and-mouse).
+
+### 🔗 Open a dashboard from Home Assistant
+
+An automation can open any dashboard by its path, for example `hatvdash://dashboard/dashboard-television/0`, or with the [`command_webview`](Mobile-Push-notification-commands#command_webview-open-a-dashboard) notification command. See [Open the app from Home Assistant](Open-the-app-from-Home-Assistant).
+
+> [!TIP]
+> **A blank or stuck dashboard?** On the full edition, the app reloads a dashboard that doesn't appear, then offers a **Reload** button. If it keeps happening, [send us the logs](How-to-get-logs).

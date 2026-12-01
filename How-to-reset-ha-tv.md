@@ -1,24 +1,29 @@
-### How to reset HA TV Dashboard and remove from Home Assistant
+## 🔄 Reset HA TV Dashboard
 
-**To make the app usable again you'll need to reset the app, so:**
+If the app is stuck and nothing else helps, clear its data and start again. You'll sign in again and redo your settings.
 
-Follow these steps to reset the HA TV Dashboard app:
-- `Device's Settings`, 
-- find `Apps`, 
-- then `All Apps` 
-- find `HA TV Dashboard` 
-- and then `Force Stop`, 
-- `Clear Cache` and `Clear Data`.
+### 1️⃣ Clear the app's data on the TV
 
-### Remove references from Home Assistant:
+In the TV's own settings:
 
-1. You can delete any devices registrations from Home Assistant on the URL below.
-`http://<home-assistant-ip>:8123/config/integrations/integration/mobile_app`
-2. Click the overflow menu next to the device you want to remove and then choose delete from the list
-3. You can then start the _HA TV Dashboard_ app again and use the name you had previously chosen.
+**Settings → Apps → All apps → HA TV Dashboard**, then:
 
+1. **Force stop**
+2. **Clear cache**
+3. **Clear data**
 
-If the issue consists after a retry enable logs and grab those. Raise an issue explaining clearly step-by-step what you are doing and we'll do our best to help.
+The menu names vary a little between TVs.
 
-**[How to get Logs](How-to-get-logs)**
+### 2️⃣ Remove the old TV from Home Assistant
 
+Otherwise Home Assistant keeps the old registration, and the new one may get a name ending in `_2`, which changes its notify action.
+
+1. In Home Assistant, open **Settings → Devices & services → Mobile App**.
+2. Open the TV's device, select ⋮ → **Delete**.
+
+### 3️⃣ Sign in again
+
+Open the app and [sign in](HA-TV-Dashboard-configure-app). Use the same TV name as before, and your automations' `notify.mobile_app_<tv>` keeps working.
+
+> [!TIP]
+> Still not right? [Get the logs](How-to-get-logs) and [tell us](How-to-report-issues) step by step what you did.

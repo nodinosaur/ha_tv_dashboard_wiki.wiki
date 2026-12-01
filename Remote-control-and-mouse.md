@@ -1,10 +1,10 @@
-## Remote control and mouse
+## 🎮 Remote control and mouse
 
 _From version 2026.12.0 (156)._
 
 ### Moving around your dashboard: Cursor or Focus
 
-There are two ways to use your Home Assistant dashboard with the remote. Choose one in `Settings` → `Dashboard` → `Settings` → `Remote control`. The change applies to the open dashboard straight away.
+There are two ways to use your Home Assistant dashboard with the remote. Choose one in **Settings → Dashboard → Settings → Remote control**. The change applies to the open dashboard straight away.
 
 **Cursor** (the default, as before)
 - The D-pad moves an on-screen pointer, and OK taps whatever is under it.

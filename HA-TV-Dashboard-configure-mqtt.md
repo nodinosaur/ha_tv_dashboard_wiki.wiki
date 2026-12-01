@@ -1,34 +1,61 @@
-### Configure MQTT
+## 📡 MQTT
 
-Navigate to settings
+MQTT is **optional**. Notifications already reach the TV through Home Assistant's Mobile App integration. Set up MQTT if you'd like to:
 
-![Step one](images/setup-overlay-01.png)
+- send the **information cards** (time, weather, Tube status, calendar) from the [MQTT scripts](#-ready-made-scripts), or
+- see whether the TV is **online** in Home Assistant, as a connectivity sensor.
 
-Navigate to `Mqtt Config`
+You'll need an MQTT broker, such as the [Mosquitto add-on](https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md), and Home Assistant's [MQTT integration](https://www.home-assistant.io/integrations/mqtt).
 
-![Step two](images/setup-mqtt-01.png)
+### Set it up on the TV
 
-Navigate to `Add`
+1. Open **Settings → MQTT** and select **Add MQTT Config**.
+2. Enter your broker's address, with its protocol and port, for example `http://192.168.1.10:1883`. The username and password are optional.
+3. Turn on **Enable MQTT Client**.
 
-![Step three](images/setup-mqtt-02.png)
+Changes take effect as soon as you save them; there's no need to restart the app.
 
-Enter your MQTT broker address and any other credentials
+| Setting | Default | What it's for |
+| :--- | :--- | :--- |
+| **Base Topic** | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection` |
+| **Client Id** | `tv_dashboard` | Give each TV its own, and its own base topic, if you have more than one |
+| **Enable MQTT Discovery** | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
+| **Discovery Base Topic** | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
+| **Discovery Display Name** | `TV Dashboard` | The device's name in Home Assistant |
+| **EnableSSL/TLS Connection** | off | Connects on port 8883 with TLS |
+| **MQTT Version** | | Match your broker |
 
-![Step four](images/setup-mqtt-03.png)
+> [!NOTE]
+> With the defaults, everything below publishes to **`tv/dashboard/command`**.
 
-Enable the MQTT Client
+### Test it
 
-![Step five](images/setup-mqtt-04.png)
+In Home Assistant, open **Developer tools → Actions**, switch to YAML mode and run:
 
-**NOTE:** the default topic is: `tv/dashboard/command`
+```yaml
+action: mqtt.publish
+data:
+  topic: tv/dashboard/command
+  payload: |-
+    time:
+      local: "{{ now().strftime('%H:%M') }}"
+```
 
-Explore the other settings and review the example MQTT scripts:
+The time appears on the TV.
 
-- [Show Tube](MQTT-script-send-tube)
-- [Show Weather](MQTT-script-send-weather)
-- [Show Time](MQTT-script-send-time)
-- [Show Calendar](MQTT-script-send-today-calendar-events)
+### 📜 Ready-made scripts
 
-A layout to trigger the above scripts:
-- [Layout](Layout-MQTT-script-buttons)
+Each script sends one card to the TV. Add them in **Settings → Automations & scenes → Scripts → + Add script → Create new script**, then ⋮ → **Edit in YAML**.
 
+| | Script | Shows |
+| :---: | :--- | :--- |
+| 🕐 | [Show Time](MQTT-script-send-time) | The time |
+| 🌤️ | [Show Weather](MQTT-script-send-weather) | The temperature and conditions, with a day or night icon |
+| 🚇 | [Show Tube Status](MQTT-script-send-tube) | Every London Underground line's status |
+| 📅 | [Show Calendar Events](MQTT-script-send-today-calendar-events) | Your next calendar event |
+| 🔌 | [Show WebSocket Status](MQTT-script-show-websocket-state) | The app's connection to Home Assistant, for troubleshooting |
+
+Then put them on a dashboard as [buttons](Layout-MQTT-script-buttons), or say them to your [Google Assistant](Google-Assistant-Automations-Execute-script).
+
+> [!TIP]
+> **No MQTT?** The same cards can be sent as notifications, with `notif_type: weather`, `time`, `transit` or `calendar`. See [Information cards](Mobile-Push-notification-types#information-cards). The [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) import them in a couple of clicks.

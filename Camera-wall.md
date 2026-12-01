@@ -1,0 +1,46 @@
+## 🎥 Camera wall
+
+The **Cameras** tab shows up to nine of your Home Assistant cameras at once. The layout follows the count: four cameras make a 2×2 grid, up to nine make 3×3.
+
+### Build your wall
+
+1. Open the **Cameras** tab.
+2. Select a camera in the list on the left to add it to the wall. The wall remembers your cameras, in order, for next time. You can also add them in **Settings → Cameras → Camera wall → Add camera**.
+3. **Full screen** shows only the wall. **Remove last** takes off the camera you added last.
+
+### Look closer
+
+| Press | To |
+| :---: | :--- |
+| <kbd>OK</kbd> on a tile | Fill the screen with that camera |
+| <kbd>▼</kbd> on that camera | Reach the 🔊 speaker button, to turn its [sound](Camera-sound) on or off |
+| <kbd>Back</kbd> | Back to the wall, then out of full screen |
+
+### Live or picture
+
+Some tiles play live video; the rest show a picture that refreshes every 10 seconds. Set how many play live in **Settings → Cameras → Camera wall → Live tiles**.
+
+> [!TIP]
+> **Tiles stay black?** Your TV may not be able to play that many videos at once. The app warns you when it hits the TV's limit; lower **Live tiles** until they all play.
+
+### Settings → Cameras → Camera wall
+
+| Setting | What it does |
+| :--- | :--- |
+| **The list of cameras** | **Add camera**, **Move up**, **Move down** and **Remove** set what's on the wall, in order |
+| **Live tiles** | How many tiles play live video |
+| **Open Cameras in full screen** | Start in full screen every time |
+| **Hidden cameras** | Cameras you never want to see. They leave the Cameras tab, the wall and [Home Control](Home-Control), and stay in Home Assistant |
+| **Sound** | A switch and a volume for each camera. See [Camera sound](Camera-sound) |
+
+### A camera that plays slowly, or not at all?
+
+**Settings → Cameras → Feeds** lets you give a camera its own stream address, such as an RTSP address from the camera itself or a [go2rtc](https://github.com/AlexxIT/go2rtc) link, when Home Assistant's stream is slow or doesn't play.
+
+### Open a camera from Home Assistant
+
+`hatvdash://cameras/camera.front_door` opens that camera, full screen. See [Open the app from Home Assistant](Open-the-app-from-Home-Assistant).
+
+### Hide the Cameras tab
+
+Don't use it? Hide it in **Settings → App → Options → Tabs**. Cameras still work in Home Control and in notifications.

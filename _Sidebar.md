@@ -1,47 +1,43 @@
-### Introduction
-* [Getting Started](HA-TV-Dashboard-about)
-* [First run configuration](HA-TV-Dashboard-configure-app)
-* [Configure Overlay Permission](HA-TV-Dashboard-configure-overlay)
-* [Configure MQTT](HA-TV-Dashboard-configure-mqtt)
-* [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
-* [Configure Notifications for Android TV Server](HA-TV-Dashboard-configure-NfATv)
+### [🏠 Home](Home)
+* [✨ What's new in 2026.12.0](Whats-new)
+
+### 🚀 Getting started
+* [Getting started](HA-TV-Dashboard-about)
+* [Sign in to Home Assistant](HA-TV-Dashboard-configure-app)
+* [Allow overlays](HA-TV-Dashboard-configure-overlay)
+* [Show your dashboard](HA-TV-Dashboard-configure-dashboard)
+* [MQTT (optional)](HA-TV-Dashboard-configure-mqtt)
+
+### 📺 Using the app
 * [Remote control and mouse](Remote-control-and-mouse)
+* [Camera wall](Camera-wall)
+* [Camera sound](Camera-sound)
+* [Home Control](Home-Control)
 * [Open the app from Home Assistant](Open-the-app-from-Home-Assistant)
 
----
-
-### Mobile Push Notifications to TV
-* [Config](Mobile-Push-notification-config)
-* [Mobile Push Notifcation Camera Snapshot Example Automation](Mobile-Push-notifcation-camera-snapshot-example-automation)
-* [Nest Hello Doorbell Person Detection](Mobile-Push-notification-Detect-person)
+### 🔔 Notifications
+* [Your first notification](Mobile-Push-notification-config)
 * [Notification types](Mobile-Push-notification-types)
-* [Notification buttons and click to open](Mobile-Push-notification-actions)
-* [Notification commands](Mobile-Push-notification-commands)
-* [Camera sound](Camera-sound)
+* [Buttons and click to open](Mobile-Push-notification-actions)
+* [Commands](Mobile-Push-notification-commands)
+* [Camera pop-up automations](Mobile-Push-notifcation-camera-snapshot-example-automation)
+* [Nest doorbell on the TV](Mobile-Push-notification-Detect-person)
 
----
+### 📡 MQTT scripts
+* [Time](MQTT-script-send-time) · [Weather](MQTT-script-send-weather)
+* [Tube status](MQTT-script-send-tube) · [Calendar](MQTT-script-send-today-calendar-events)
+* [Connection](MQTT-script-show-websocket-state)
+* [Dashboard buttons](Layout-MQTT-script-buttons)
+* [Google Assistant](Google-Assistant-Automations-Execute-script)
 
-### Configure MQTT Scripts
-* [Show Time](MQTT-script-send-time)
-* [Show Calendar Events](MQTT-script-send-today-calendar-events)
-* [Show Tube Status](MQTT-script-send-tube)
-* [Show Weather](MQTT-script-send-weather)
-* [Show WebSocket Status](MQTT-script-show-websocket-state)
-
----
-
-### Notifications for Android TV/ Fire TV
-* [Config](Notifications-for-Android-TV-config)
-* [Nest Hello Doorbell Person Detection](Notifications-for-Android-TV-Detects-Person)
-* [Nest Hello Doorbell Pressed](Notifications-for-Android-TV-Pressed)
-* [Using Curl](Notifications-for-Android-TV-curl)
-* [Additional Info](Notifications-for-Android-TV)
-
----
-
-### Additional 
+### 🛠️ Help
 * [How to get logs](How-to-get-logs)
 * [Developer mode](Developer-mode)
-* [How to reset HA TV Dashboard](How-to-reset-ha-tv)
-* [How to Report Issues](How-to-report-issues)
-* [Assets](Graphical-assets)
+* [Reset the app](How-to-reset-ha-tv)
+* [Report an issue](How-to-report-issues)
+* [Graphical assets](Graphical-assets)
+* [Moving from Notifications for Android TV](Notifications-for-Android-TV)
+
+---
+
+📦 [Blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) · ▶️ [Videos](https://www.youtube.com/@androidalliance8235) · ☕ [Support](https://buymeacoffee.com/hatvdash)

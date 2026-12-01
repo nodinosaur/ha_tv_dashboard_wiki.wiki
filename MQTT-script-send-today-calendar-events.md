@@ -1,24 +1,28 @@
+## 📅 Show your next calendar event on the TV
 
-![Select Home Assistant Instance](images/script-mqtt-calendar-event.png)
+<p align="center"><img src="images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="640"></p>
+
+Shows your calendar's next event: its time, title and description. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt) and a calendar in Home Assistant, such as [Local Calendar](https://www.home-assistant.io/integrations/local_calendar) or Google Calendar.
+
+Add it in **Settings → Automations & scenes → Scripts → + Add script → Create new script**, then ⋮ → **Edit in YAML**. Change `calendar.local` to your calendar, then save:
 
 ```yaml
 alias: Send Today Calendar Events by MQTT to TV
-sequence:
-  - service: mqtt.publish
-    data:
-      qos: 0
-      retain: false
-      topic: tv/dashboard/command
-      payload_template: |-
-        calendar:
-          message: {{ state_attr("calendar.local", "message") }}
-          description: {{ state_attr("calendar.local", "description") }}
-          start_time: {{ state_attr("calendar.local", "start_time") }}
+icon: mdi:calendar-arrow-right
 mode: single
-icon: hass:calendar-arrow-right
+sequence:
+  - action: mqtt.publish
+    data:
+      topic: tv/dashboard/command
+      payload: |-
+        calendar:
+          message: "{{ state_attr('calendar.local', 'message') }}"
+          description: "{{ state_attr('calendar.local', 'description') }}"
+          start_time: "{{ state_attr('calendar.local', 'start_time') }}"
 ```
 
-#### Additional info:
-- Call the script from a button as shown [here](layout-MQTT-script-buttons)
+### Use it
 
-- Add voice functionality as shown [here](Google-Assistant-Automations-Execute-script)
+- ⏰ Run it every morning: an automation with a `time` trigger at `07:30` and the action `script.send_today_calendar_events_by_mqtt_to_tv`.
+- ▶️ Put it on a dashboard as a [button](Layout-MQTT-script-buttons), or say it to [Google Assistant](Google-Assistant-Automations-Execute-script).
+- 🔔 No MQTT? Send the same card as a [notification](Mobile-Push-notification-types#-calendar).

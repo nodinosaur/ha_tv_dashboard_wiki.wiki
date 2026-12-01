@@ -1,22 +1,26 @@
+## 🕐 Show the time on the TV
 
-![Select Home Assistant Instance](images/script-mqtt-time.png)
+<p align="center"><img src="images/script-mqtt-time.png" alt="The time card on Google TV" width="640"></p>
+
+A small clock card over whatever you're watching. Needs [MQTT set up](HA-TV-Dashboard-configure-mqtt).
+
+Add it in **Settings → Automations & scenes → Scripts → + Add script → Create new script**, then ⋮ → **Edit in YAML**, paste and save:
 
 ```yaml
 alias: Send Time by MQTT to TV
-sequence:
-  - service: mqtt.publish
-    data:
-      qos: 0
-      retain: false
-      topic: tv/dashboard/command
-      payload_template: |-
-        time:
-          local: {{ states("sensor.time") }}
+icon: mdi:home-clock-outline
 mode: single
-icon: hass:home-clock-outline
+sequence:
+  - action: mqtt.publish
+    data:
+      topic: tv/dashboard/command
+      payload: |-
+        time:
+          local: "{{ now().strftime('%H:%M') }}"
 ```
 
-#### Additional info:
-- Call the script from a button as shown [here](layout-MQTT-script-buttons)
+### Use it
 
-- Add voice functionality as shown [here](Google-Assistant-Automations-Execute-script)
+- ▶️ Put it on a dashboard as a [button](Layout-MQTT-script-buttons).
+- 🗣️ Run it by voice with [Google Assistant](Google-Assistant-Automations-Execute-script).
+- 🔔 No MQTT? Send the same card as a [notification](Mobile-Push-notification-types#-time).

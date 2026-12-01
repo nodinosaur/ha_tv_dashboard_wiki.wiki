@@ -1,60 +1,72 @@
-### Best practices
-**Create a new user** for the HA TV Dashboard, a suggestion might be calling it `Television`
+## 🔑 Sign in to Home Assistant
 
-**How do I do this?**
-- Open Home Assistant `Settings`
-- Scroll down and select `People`
-- Click on `Users` in the top tab bar
-- Tap `+ ADD USER`
-- Fill out the form
-  - You can set `Local access only` to `on` as this app is not portable
+Signing in takes three steps, and the app tells you which one you're on: **Connect**, **Sign in**, **Name this TV**.
 
-![Step one](images/setup-user-00.png)
+> [!TIP]
+> **Typing on a TV is slow.** Open the remote in the **Google TV app** on your phone: it shows a keyboard whenever a text field on the TV is selected.
 
-### Launching the app and first Run configuration
+### Before you start: a user for the TV
 
-The app should automatically detect any Home Assistant instances that are on the same network as your Android TV device, in this example there are two.
+We suggest a Home Assistant user just for the TV, called `Television` for example. Then you can see what the TV does, and remove it on its own.
 
-![Step one](images/setup-connect-01.png)
+1. In Home Assistant, open **Settings → People**.
+2. Select **Users** at the top, then **+ Add user**.
+3. Fill in the form. Turn **Local access only** on: the TV stays at home.
 
-Navigate to select the instance you wish to use.
+![Adding a user in Home Assistant](images/setup-user-00.png)
 
-![Step two](images/setup-connect-02.png)
+### Step 1 · Connect
 
-![Step three](images/setup-connect-03.png)
+The app searches your network for Home Assistant. This usually takes a few seconds.
 
+- **Found it?** Select your server. It's marked _Found on your network_.
+- **Not there?** Choose **Enter an address** and type the address you open Home Assistant with in a browser, with its port:
 
+| Example | When |
+| :--- | :--- |
+| `http://homeassistant.local:8123` | The usual address at home |
+| `http://192.168.1.10:8123` | Use the IP address if the name doesn't work: TVs often can't find names that only your router knows |
+| `https://example.duckdns.org` | A server you reach from outside your home, with a certificate |
 
+If it can't connect, the app says why, and what to try:
 
-If the server is not shown, then you can enter the Home Assistant address:
+| The message says | Try |
+| :--- | :--- |
+| Nothing answered | Check the address and the port (usually `8123`), and that the TV and Home Assistant are on the same network |
+| Didn't answer in time | Is Home Assistant running? Is the port right? |
+| Can't find that name | Use Home Assistant's IP address instead |
+| Doesn't trust the certificate | Use `http://` if Home Assistant isn't set up for `https`, or install your certificate authority on the TV (**Settings → Security** on the TV) |
 
-![Step five](images/setup-connect-04.png)
+### Step 2 · Sign in
 
-![Step six](images/setup-connect-05.png)
+Home Assistant's own login page opens. Sign in with the user you made for the TV. The app asks Home Assistant for its own access token; your password isn't kept.
 
-Once the Home Assistant instance has been selected you will be asked to ender your login credentials so that HA TV Dashboard can request an access token.
+### Step 3 · Name this TV
 
-![Step four](images/setup-connect-06.png)
+Give the TV a name, such as `Living Room TV` or `Loft TV`, and select **Confirm**.
 
-If everything has gone OK, you will see a confirmation screen.
+> [!IMPORTANT]
+> **The name decides your notify action.** A TV named `Living Room TV` gets `notify.mobile_app_living_room_tv` in Home Assistant. You'll use it in every notification. Forgot it? On the TV, **Settings → Help → Notifications** shows it.
 
-![Step seven](images/setup-connect-07.png)
+The app now appears in Home Assistant under **Settings → Devices & services → Mobile App**.
 
-Name the Android TV device. i.e. LoungeTV, LoftTV
+### What next?
 
-![Step eight](images/setup-connect-08.png)
+| | |
+| :--- | :--- |
+| 1️⃣ | [Allow overlays](HA-TV-Dashboard-configure-overlay), so notifications can appear over other apps |
+| 2️⃣ | [Add your dashboard](HA-TV-Dashboard-configure-dashboard) |
+| 3️⃣ | [Send your first notification](Mobile-Push-notification-config) |
+| 4️⃣ | [Set up Home Control](Home-Control) and [MQTT](HA-TV-Dashboard-configure-mqtt), if you want them |
 
-From here you will be taken to the app home screen.
+### Tidy up the tabs
 
-Next you need to configure:
-* [Configure Overlay Permission](HA-TV-Dashboard-configure-overlay)
-* [Configure MQTT](HA-TV-Dashboard-configure-mqtt)
-* [Configure Dashboard](HA-TV-Dashboard-configure-dashboard)
+The app has three tabs: **Notifications**, **Dashboard** and **Cameras**.
 
-### Hiding tabs
-
-From version 2026.12.0, you can hide any of the app's tabs (Notifications, Dashboard, Cameras) in `Settings` → `App` → `Options` → `Tabs`. One tab always stays. A hidden tab keeps its place, so it comes back where it was.
+- **Move between them:** press <kbd>▲</kbd> to reach the tabs, then <kbd>◀</kbd> <kbd>▶</kbd>. The tab you land on opens straight away.
+- **Change their order:** hold <kbd>OK</kbd> on a tab until arrows appear beside it, move it with <kbd>◀</kbd> <kbd>▶</kbd>, then press <kbd>OK</kbd> or <kbd>Back</kbd>.
+- **Hide the ones you don't use:** **Settings → App → Options → Tabs**. One tab always stays.
 
 ### Help on the TV
 
-`Settings` → `Help` explains what the app can do and how to use it, with examples for your TV, such as its notify action and links to your dashboards.
+**Settings → Help** explains what the app can do and how to use it, in five tabs: Remote, Notifications, Home Control, Cameras and Automations. The examples use your own TV's notify action and dashboards, and its QR codes open the [video guides](https://www.youtube.com/@androidalliance8235) and [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) on your phone.

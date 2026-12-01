@@ -1,104 +1,259 @@
-### Example notification of additional notification types
+## 🖼️ Notification types
 
-<details><summary>Info types</summary>
+Pick the kind of card with `notif_type`. Every example here is ready to paste into **Developer tools → Actions** (YAML mode): just change `notify.mobile_app_<tv>` to [your TV's](Mobile-Push-notification-config).
 
-*alert | default | info | status | warning*
+| | Type | Use it for |
+| :---: | :--- | :--- |
+| 💬 | [Info cards](#info-cards): `info`, `alert`, `status`, `warning` | "The washing has finished", "The garage door is open" |
+| 📹 | [Camera](#camera): no `notif_type`, or `stream` | The doorbell, a motion alert |
+| 🖼️ | [Image](#image) | A picture: a chart, a map, a snapshot |
+| 🌤️ | [Information cards](#information-cards): `weather`, `time`, `transit`, `calendar` | A glance at the weather, the Tube, your day |
 
-### Simple example.
+Every card can also have [buttons](Mobile-Push-notification-actions), and the look of every card is set in [`config`](Mobile-Push-notification-config#reference-config).
+
+---
+
+### Info cards
+
+<p align="center">
+  <img src="images/showcase/05-notifications.jpg" alt="Three info cards over a film" width="820">
+</p>
+
+A title and a message on a coloured card, with a stripe down its left side. Each type has its own colours; set your own with `color` (the card) and `priority_color` (the stripe).
+
+| `notif_type` | Stripe | Card |
+| :--- | :--- | :--- |
+| `info` | 🟩 green | off-white |
+| `alert` | 🟧 amber | pale yellow |
+| `status` | 🟦 blue | light blue |
+| `warning` | 🟥 red | light pink |
 
 ```yaml
-action: notify.mobile_app_emulatortv
+action: notify.mobile_app_<tv>
 data:
+  title: Washing machine
+  message: The cycle has finished
   data:
     notif_type: info
+    tag: washing
     config:
-      priority_color: "#4085F3"
-      color: "#BDE2FF"
-  message: Alien detected
-  title: UFO detected
+      position: top-left
+      duration: 30
 ```
+
+<details>
+<summary><b>An automation: tell the TV when the washing is done</b></summary>
+
+```yaml
+alias: Washing finished, tell the TV
+triggers:
+  - trigger: state
+    entity_id: sensor.washing_machine_status
+    to: finished
+actions:
+  - action: notify.mobile_app_<tv>
+    data:
+      title: Washing machine
+      message: The cycle has finished
+      data:
+        notif_type: info
+        tag: washing
+        config:
+          position: top-left
+          duration: 60
+          color: green
+          priority_color: "#00FF00"
+mode: single
+```
+
+Then close it once the door is opened, with [`clear_notification`](Mobile-Push-notification-commands#clear_notification-close-a-notification) and `tag: washing`.
+
+</details>
+
+<details>
+<summary><b>A warning that stays until you've seen it</b></summary>
+
+```yaml
+alias: Garage left open
+triggers:
+  - trigger: state
+    entity_id: cover.garage_door
+    to: open
+    for:
+      minutes: 10
+actions:
+  - action: notify.mobile_app_<tv>
+    data:
+      title: Garage
+      message: The door has been open for 10 minutes
+      data:
+        notif_type: warning
+        actions:
+          - action: CLOSE_GARAGE
+            title: Close it
+          - action: IGNORE_GARAGE
+            title: Leave it
+        config:
+          position: bottom-right
+          duration: 60
+          width: 480
+mode: single
+```
+
+The buttons need an automation that waits for them: see [Notification buttons](Mobile-Push-notification-actions#waiting-for-a-button-in-an-automation).
 
 </details>
 
 ---
 
-<details><summary>Image</summary>
+### Camera
 
-### Simple example.
+<p align="center">
+  <img src="images/showcase/04-camera-popup.jpg" alt="A camera pop-up over a film" width="820">
+</p>
 
-```yaml
-action: notify.mobile_app_emulatortv
-data:
-  data:
-    notif_type: image
-    image: http://192.168.86.15:8123/local/tmp/ha_tv_dash.png
-    config:
-  message: ""
-```
-
-### Detailed example.
+Live video from a Home Assistant camera, with a title and message under it. Leave out `notif_type` (or use `stream`, which isn't kept in the notification history).
 
 ```yaml
-action: notify.mobile_app_emulatortv
+action: notify.mobile_app_<tv>
 data:
+  title: Front door
+  message: Someone's at the door
   data:
-    notif_type: image
-    image: http://192.168.86.15:8123/local/tmp/ha_tv_dash.png
-    config:
-      duration: 30
-      position: bottom-left
-      transparency: 2
-  message: ""
-```
-</details>
-
----
-
-<details><summary>Camera streaming</summary>
-
-### Simple example.
-
-```yaml
-action: notify.mobile_app_emulatortv
-data:
-  message: ""
-  data:
-    notif_type: stream
+    entity_id: camera.front_door
+    camera_name: Front door
     video: hls
-    filter: null
-    entity_id: camera.driveway_cam
     config:
-      position: bottom-left
-      duration: 30
-      show_frame: false
-```
-
-### Detailed example.
-
-```yaml
-action: notify.mobile_app_emulatortv
-data:
-  message: ""
-  title: Driveway Cam
-  data:
-    notif_type: stream
-    video: hls
-    image: null
-    icon: http://192.168.86.15:8123/local/nest/nest_doorbell_150px.png
-    filter: null
-    entity_id: camera.driveway_cam
-    camera_name: Driveway Cam
-    config:
-      fontsize: medium
       position: top-right
-      duration: 30
-      transparency: 5
-      color: "#282C35"
-      show_frame: true
+      width: 480
+      duration: 20
 ```
 
-</details>
+| Param | What it does |
+| :--- | :--- |
+| `video: hls` | Live video from Home Assistant. The most reliable choice. An `rtsp://…` address works on many TVs too |
+| `image` | A picture to show while the video starts, or instead of it. Without one, the app takes one from the camera |
+| `icon` | A small icon beside the text, such as a [doorbell](Graphical-assets) |
+| `width` | `480` makes it twice as big |
+| `show_frame: false` | No border round the video |
+| `audio: true` | Play the camera's [sound](Camera-sound) |
+
+<p align="center">
+  <img src="images/showcase/04-camera-popup-large.jpg" alt="A large camera pop-up over a film" width="640"><br>
+  <em><code>width: 480</code></em>
+</p>
+
+Full automations: [Camera snapshot](Mobile-Push-notifcation-camera-snapshot-example-automation) · [Nest doorbell, person detected](Mobile-Push-notification-Detect-person).
 
 ---
 
-Info, image and camera notifications can also have buttons, and can open a camera or dashboard: see [Notification buttons and click to open](Mobile-Push-notification-actions). To make the TV do something without showing anything, see [Notification commands](Mobile-Push-notification-commands).
+### Image
+
+A picture on its own, such as a weather map, a chart or a camera snapshot. `message` can be empty.
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  message: ""
+  data:
+    notif_type: image
+    image: http://192.168.1.10:8123/local/weather/rain_radar.png
+    config:
+      position: bottom-left
+      duration: 30
+      transparency: 4
+```
+
+> [!TIP]
+> Files in your Home Assistant `config/www` folder are served at `http://<your-home-assistant>:8123/local/…`. Save a snapshot there with `camera.snapshot`, then send its address.
+
+---
+
+### Information cards
+
+Ready-made cards that read your Home Assistant sensors. They're also available over [MQTT](HA-TV-Dashboard-configure-mqtt), and as [blueprints](https://github.com/nodinosaur/ha_tv_dashboard_blueprints) you can import in a couple of clicks.
+
+#### 🌤️ Weather
+
+<p align="center"><img src="images/script-mqtt-weather.png" alt="The weather card on Google TV" width="560"></p>
+
+Change `weather.home` to your weather entity, such as `weather.forecast_home`.
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Weather
+  message: Weather
+  data:
+    notif_type: weather
+    weather:
+      temperature: "{{ state_attr('weather.home', 'temperature') }}"
+      temperature_unit: "{{ state_attr('weather.home', 'temperature_unit') }}"
+      conditions: "{{ states('weather.home') | replace('-', ' ') | title }}"
+      state: "{{ states('weather.home') }}"
+      sun: "{{ states('sun.sun') }}"
+      time: "{{ now().strftime('%H:%M') }}"
+```
+
+#### 🕐 Time
+
+<p align="center"><img src="images/script-mqtt-time.png" alt="The time card on Google TV" width="560"></p>
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Time
+  message: Time
+  data:
+    notif_type: time
+    time:
+      local: "{{ now().strftime('%H:%M') }}"
+```
+
+#### 🚇 Transit
+
+<p align="center"><img src="images/showcase/07-transit.jpg" alt="The Tube status card over a film" width="820"></p>
+
+One row per line, each with its colour and status. `group` adds one row for "all the others".
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Tube
+  message: Tube
+  data:
+    notif_type: transit
+    transit:
+      group:
+        label: All other lines
+        hex_color: "#0618A1"
+        status: Good Service
+      status:
+        - label: Central
+          hex_color: "#CA392D"
+          status: "{{ states('sensor.central') }}"
+        - label: Victoria
+          hex_color: "#0091C6"
+          status: "{{ states('sensor.victoria') }}"
+```
+
+The [Tube status script](MQTT-script-send-tube) has every London Underground line and colour.
+
+#### 📅 Calendar
+
+<p align="center"><img src="images/script-mqtt-calendar-event.png" alt="The calendar card on Google TV" width="560"></p>
+
+Your calendar's next event. Change `calendar.home` to yours.
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Calendar
+  message: Calendar
+  data:
+    notif_type: calendar
+    calendar:
+      message: "{{ state_attr('calendar.home', 'message') }}"
+      description: "{{ state_attr('calendar.home', 'description') }}"
+      start_time: "{{ state_attr('calendar.home', 'start_time') }}"
+```
