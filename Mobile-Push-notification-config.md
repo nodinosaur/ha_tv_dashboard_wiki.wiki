@@ -30,7 +30,7 @@ data:
 A card appears at the bottom right of the TV, over whatever is playing, for 8 seconds:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info.jpg" alt="An info card on the TV" width="300">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info-icon.jpg" alt="An info card on the TV" width="340">
 </p>
 
 > [!IMPORTANT]

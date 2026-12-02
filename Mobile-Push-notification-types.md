@@ -36,8 +36,8 @@ data:
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info.jpg" alt="An info card: Washing machine, The cycle has finished" width="300"><br>
-  <em>With no colours set</em>
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info-icon.jpg" alt="An info card with a washing machine picture: Washing machine, The cycle has finished" width="340"><br>
+  <em>With an <code>icon</code>: a picture in Home Assistant's <code>/config/www/tv/</code> folder</em>
 </p>
 
 #### 😀 Emojis and live values
