@@ -88,7 +88,7 @@ See them all, with pictures, in **[Notification types](Mobile-Push-notification-
 | `width` | The card's width in dp: `240`, or `480` for twice as wide | `240` |
 | `color` | The card: `grey`, `black`, `indigo`, `green`, `red`, `cyan`, `teal`, `amber`, `pink`, or a colour such as `"#FFF8E1"`. The text turns black or white to suit it | `#282C35`, dark |
 | `priority_color` | The bar on the left of an info card, such as `"#FF6F00"` | by type: [see Colours](Mobile-Push-notification-types#-colours) |
-| `transparency` | `0` to `5`, where `5` is solid | `5` |
+| `transparency` | How solid the card is: `5` solid, `0` 80%, `4` 75%, `3` half, `2` a quarter. Avoid `1`: it makes the card invisible | `5` |
 | `show_frame` | `true` or `false`: the border round a camera | `true` |
 | `audio` | `true` plays a camera's [sound](Camera-sound) | silent |
 | `volume` | The camera's sound level, `0` to `100` | `100` |

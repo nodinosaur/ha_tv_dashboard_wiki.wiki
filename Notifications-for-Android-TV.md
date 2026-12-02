@@ -14,7 +14,7 @@ When the app signed in, it got its own: **`notify.mobile_app_<tv>`**. See [Your 
 | Notifications for Android TV | Mobile App |
 | :--- | :--- |
 | `action: notify.lounge_tv` | `action: notify.mobile_app_lounge_tv` |
-| `data:` → `duration`, `position`, `fontsize`, `color`, `transparency` | `data:` → `data:` → **`config:`** → the same names. `transparency` is a number from `0` to `5` |
+| `data:` → `duration`, `position`, `fontsize`, `color`, `transparency` | `data:` → `data:` → **`config:`** → the same names. `transparency` is a number: `5` solid, `3` half ([all values](Mobile-Push-notification-config#reference-config)) |
 | `image:` → `url:` | `image:` with the address |
 | `image:` → `path:` (a file on the server) | Move the file into `/config/www`, then `image: http://<server>:8123/local/<file>` |
 | `icon:` → `url:` or `path:` | `icon:`, the same way as `image` |
