@@ -6,6 +6,7 @@ _Release 156, December 2026. The full list is on the TV in **Settings → About 
 
 | | |
 | :--- | :--- |
+| ✉️ **Just a title and message** | That's all a notification needs now: it shows as an info card. `config` is still how you change the look. [Your first notification →](Mobile-Push-notification-config) |
 | 🔘 **Buttons** | Up to three buttons on a notification. OK presses one, and Home Assistant gets the same event a phone sends, so one automation works on both. [Notification buttons →](Mobile-Push-notification-actions) |
 | 👉 **Click to open** | OK on a camera notification opens that camera, or a dashboard, in the app. [Click to open →](Mobile-Push-notification-actions#click-to-open-clickaction) |
 | 🎬 **Commands** | Open an app, pause the film, set the volume, open a dashboard, close a notification or update the sensors, with nothing shown on screen. The same commands as the Home Assistant companion app. [Notification commands →](Mobile-Push-notification-commands) |
@@ -34,6 +35,8 @@ Links such as `hatvdash://dashboard/<path>`, `hatvdash://cameras/<camera>` and `
 - **Hide any tab** you don't use: Settings → App → Options → Tabs.
 - **Clearer certificate errors**: when a secure connection fails, the app says to use `http://`, or a certificate from a public authority such as Let's Encrypt. A certificate authority you installed on the TV is now trusted too, on TVs that let you install one.
 - A clearer message when a typed address can't be reached, saying what went wrong and what to try.
+- **Paste a dashboard's whole address** in Settings → Dashboard: the app keeps just the path. If a dashboard can't be loaded, the Dashboard tab says so, with a Reload button, instead of spinning. [Configure Dashboard →](HA-TV-Dashboard-configure-dashboard)
+- **MQTT with more than one TV**: each new setup gets its own client id, and a Base Topic and Display Name from the TV's name. TVs set up earlier keep theirs; Reset gives them their own. [MQTT →](HA-TV-Dashboard-configure-mqtt)
 
 ### 🐞 Fixes
 

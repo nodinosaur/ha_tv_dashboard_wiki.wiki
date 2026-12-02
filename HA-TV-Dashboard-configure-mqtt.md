@@ -21,11 +21,11 @@ Changes take effect as soon as you save them; there's no need to restart the app
 
 | Setting (tab) | Default | What it's for |
 | :--- | :--- | :--- |
-| **Base Topic** (Settings ii.) | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection`. With more than one TV, give each its own, such as `tv/lounge`, to send to one TV at a time |
+| **Base Topic** (Settings ii.) | `tv/dashboard/` and the TV's name, such as `tv/dashboard/lounge_tv`: the same name as in its notify action, `notify.mobile_app_lounge_tv` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection`. Each TV needs its own, so you can send to one TV at a time |
 | **Client Id** (Settings ii.) | `tv_dashboard_` and six letters or digits, such as `tv_dashboard_k3x9q2` | The name the TV gives the broker. Every TV on the same broker needs its own: see the note below |
 | **Enable MQTT Discovery** (Discover) | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
 | **Discovery Base Topic** (Discover) | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
-| **Discovery Display Name** (Discover) | `TV Dashboard` | The device's name in Home Assistant |
+| **Discovery Display Name** (Discover) | The TV's name, such as `Lounge TV` | The device's name in Home Assistant |
 | **EnableSSL/TLS Connection** (Version) | off | Connects on port 8883 with TLS |
 | **MQTT Version** (Version) | | Match your broker |
 
@@ -35,14 +35,14 @@ Changes take effect as soon as you save them; there's no need to restart the app
 | **Settings ii.** | **Discover** |
 
 > [!IMPORTANT]
-> **More than one TV on the same broker?** Each needs its own client id, or the broker keeps dropping one of them ("session taken over").
-> - **Installed from 2026.12.0:** each TV gets its own id, `tv_dashboard_` and six letters or digits, so there's nothing to do.
-> - **Set up before 2026.12.0:** the TV keeps the old shared id, `tv_dashboard` (as in the screenshot above). On every TV but one, open **Settings → MQTT → Settings ii.** and press **Reset** under **Client Id** once. It gets an id of its own.
+> **More than one TV on the same broker?** Each needs its own client id, or the broker keeps dropping one of them ("session taken over"), and its own Base Topic, or they all get the same commands.
+> - **Set up from 2026.12.0:** each TV gets its own id (`tv_dashboard_` and six letters or digits), a Base Topic from its name and its name as the Display Name, so there's nothing to do. Renaming the TV later doesn't change them, so your automations keep working.
+> - **Set up before 2026.12.0:** a working setup keeps the old shared id, `tv_dashboard`, and topic, `tv/dashboard` (as in the screenshot above). On every TV but one, open **Settings → MQTT** and press **Reset** once under **Client Id** and **Base Topic** (Settings ii.) and **Display Name** (Discover). The TV gets its own id, and a topic and name from its name. Then change the topic in your scripts to the new one.
 >
-> Reset leaves an id that's already in the new form as it is.
+> Reset leaves a client id that's already in the new form as it is.
 
 > [!NOTE]
-> With the defaults, everything below publishes to **`tv/dashboard/command`**.
+> Everything below publishes to **`<base topic>/command`**, shown as `tv/dashboard/lounge_tv/command`. Use your TV's Base Topic from **Settings → MQTT → Settings ii.**: on a TV set up before 2026.12.0 that's still `tv/dashboard`, so `tv/dashboard/command`.
 
 ### Test it
 
@@ -51,7 +51,7 @@ In Home Assistant, open **Developer tools → Actions**, switch to YAML mode and
 ```yaml
 action: mqtt.publish
 data:
-  topic: tv/dashboard/command
+  topic: tv/dashboard/lounge_tv/command   # your TV's Base Topic, then /command
   payload: |-
     time:
       local: "{{ now().strftime('%H:%M') }}"

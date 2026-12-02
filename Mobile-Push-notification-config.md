@@ -20,21 +20,35 @@ action: notify.mobile_app_<tv>
 data:
   title: Hello
   message: This came from Home Assistant
-  data:
-    notif_type: info
-    config:
-      position: bottom-right
-      duration: 8
 ```
 
-A card appears at the bottom right of the TV, over whatever is playing, for 8 seconds:
+A card appears at the bottom right of the TV, over whatever is playing, for 5 seconds. That's all a notification needs _(from 2026.12.0)_.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info-icon.jpg" alt="An info card on the TV" width="340">
 </p>
 
+To change how it looks, add `data` and its `config`. Both are optional: anything you leave out keeps its default.
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Hello
+  message: This came from Home Assistant
+  data:
+    notif_type: info        # optional: info is what you get anyway
+    config:                 # optional: how it looks
+      position: top-left
+      duration: 8
+```
+
 > [!IMPORTANT]
-> **Nothing appeared?** A notification needs `notif_type` or `config` under the inner `data`, even an empty `config:`. Without either, the TV accepts the message and shows nothing. Also check that [overlays are allowed](HA-TV-Dashboard-configure-overlay).
+> **Nothing appeared?** Check that [overlays are allowed](HA-TV-Dashboard-configure-overlay). **Before 2026.12.0**, a notification also needed `notif_type` or `config` under the inner `data`, even an empty `config:`. Without either, the TV accepted the message and showed nothing.
+
+> [!NOTE]
+> **Sending to a notify group with your phones?** From 2026.12.0 those notifications pop up on the TV too, since a title and message are enough. Send to the TV's own `notify.mobile_app_<tv>` instead, or leave the TV out of the group.
+>
+> Messages meant only for phones, such as `request_location_update` or `remove_channel`, still show nothing on the TV.
 
 ### How a notification is built
 
@@ -43,10 +57,10 @@ action: notify.mobile_app_<tv>   # 👈 your TV
 data:
   title: Front door              # the heading
   message: Someone's at the door # the text
-  data:                          # 👈 everything for the TV goes in here
+  data:                          # 👈 optional: everything for the TV goes in here
     notif_type: stream           # which kind of card: see the table below
     entity_id: camera.front_door # what to show
-    config:                      # 👈 how it looks
+    config:                      # 👈 optional: how it looks
       position: top-right
       duration: 20
 ```
@@ -55,9 +69,9 @@ data:
 
 | `notif_type` | Shows | Example |
 | :--- | :--- | :--- |
-| `info`, `alert`, `status`, `warning` | A coloured card with a title and message | [Info cards](Mobile-Push-notification-types#info-cards) |
+| `info`, `alert`, `status`, `warning` | A coloured card with a title and message. A notification with only a title and message is an `info` card _(from 2026.12.0)_ | [Info cards](Mobile-Push-notification-types#info-cards) |
 | `image` | A picture | [Image](Mobile-Push-notification-types#image) |
-| _(none)_ or `stream` | A camera: live video, a picture, or both | [Camera](Mobile-Push-notification-types#camera) |
+| `stream`, or _(none)_ with a camera's `entity_id` | A camera: live video, a picture, or both | [Camera](Mobile-Push-notification-types#camera) |
 | `weather`, `time`, `transit`, `calendar` | A ready-made information card | [Information cards](Mobile-Push-notification-types#information-cards) |
 
 See them all, with pictures, in **[Notification types](Mobile-Push-notification-types)**.
@@ -76,9 +90,11 @@ See them all, with pictures, in **[Notification types](Mobile-Push-notification-
 | `tag` | text | A name for this notification, so it can be [closed](Mobile-Push-notification-commands#clear_notification-close-a-notification) or [answered](Mobile-Push-notification-actions) | |
 | `actions` | list | Up to three [buttons](Mobile-Push-notification-actions) | |
 | `clickAction` | text | What <kbd>OK</kbd> on the notification [opens](Mobile-Push-notification-actions#click-to-open-clickaction): `entityId:camera.front_door` or a dashboard path | |
-| `config` | settings | How it looks: the next table | |
+| `config` | settings | How it looks: the next table. Optional | |
 
 ### Reference: `config`
+
+All optional: anything you leave out takes the default here.
 
 | Param | Values | Default |
 | :--- | :--- | :--- |
@@ -111,4 +127,4 @@ See them all, with pictures, in **[Notification types](Mobile-Push-notification-
 
 ### The notification history
 
-Camera notifications sent without a `notif_type` are kept on the **Notifications** tab, newest first, with their picture. In **Quick Settings** (top right of the main screen), **Pause notifications** stops them appearing for a while, and **Clear notifications** empties the history.
+Notifications sent without a `notif_type` that have a `video` or an `image` are kept on the **Notifications** tab, newest first, with their picture. They're kept even if the picture doesn't load and an info card is shown instead. A notification with neither, such as one with only a title and message (with or without `config`), is shown but not kept. In **Quick Settings** (top right of the main screen), **Pause notifications** stops them appearing for a while, and **Clear notifications** empties the history.

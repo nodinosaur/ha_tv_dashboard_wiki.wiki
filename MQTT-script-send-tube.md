@@ -43,7 +43,7 @@ mode: single
 sequence:
   - action: mqtt.publish
     data:
-      topic: tv/dashboard/command
+      topic: tv/dashboard/lounge_tv/command   # your TV's Base Topic, then /command
       payload: |
         transit:
           group:

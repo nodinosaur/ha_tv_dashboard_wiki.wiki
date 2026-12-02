@@ -15,7 +15,7 @@ variables:
 sequence:
   - action: mqtt.publish
     data:
-      topic: tv/dashboard/command
+      topic: tv/dashboard/lounge_tv/command   # your TV's Base Topic, then /command
       payload: |-
         weather:
           temperature: {{ state_attr(weather_entity, 'temperature') }}

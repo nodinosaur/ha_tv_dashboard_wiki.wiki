@@ -12,7 +12,7 @@ In every example below, replace `notify.mobile_app_<tv>` with your TV's notify a
 
 - **Commands only work through the Mobile App push channel**, the `notify.mobile_app_<tv>` action. They don't work over MQTT.
 - **A command shows nothing on the TV.** It just happens.
-- **A command with missing or wrong data** is treated as an ordinary notification. It only shows on the TV if it also has `notif_type` or `config`, the same as any other notification. Adding `notif_type: info` while you test is a handy way to see when a command was refused.
+- **A command with missing or wrong data** is treated as an ordinary notification. It only shows on the TV if it also has `notif_type` or `config`. Adding `notif_type: info` while you test is a handy way to see when a command was refused.
 - **Open an app and open a dashboard need "Display over other apps".** See [Configure Overlay Permission](HA-TV-Dashboard-configure-overlay). Without it the TV opens the permission screen once (until the app restarts) and starts nothing.
 - **Media control needs Notification access.** See [Notification access for media control](#notification-access-for-media-control) below.
 

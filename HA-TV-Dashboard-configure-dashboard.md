@@ -15,7 +15,7 @@ Open the dashboard in a browser. The path is the part of the address after the p
 | `http://homeassistant.local:8123/dashboard-television/0` | `/dashboard-television/0` |
 | `http://192.168.1.10:8123/lovelace/living-room` | `/lovelace/living-room` |
 
-Don't enter the server's address: the app already has it from when you signed in.
+Only the path is needed: the app already has the server's address from when you signed in. From 2026.12.0 you can paste the whole address too, and the app keeps just the path.
 
 ### 2️⃣ Add it on the TV
 
@@ -82,3 +82,5 @@ An automation can open any dashboard by its path, for example `hatvdash://dashbo
 
 > [!TIP]
 > **A blank or stuck dashboard?** On the full edition, the app reloads a dashboard that doesn't appear, then offers a **Reload** button. If it keeps happening, [send us the logs](How-to-get-logs).
+>
+> **"Home Assistant couldn't be loaded from this address"** _(from 2026.12.0)_: the Dashboard tab shows the address it tried, with a **Reload** button. Check that Home Assistant is running, and the dashboard's path in **Settings → Dashboard**.
