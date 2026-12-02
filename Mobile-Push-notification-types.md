@@ -29,8 +29,9 @@ data:
   data:
     notif_type: info
     tag: washing
+    icon: http://192.168.1.10:8123/local/tv/washing_machine_150px.png
     config:
-      position: top-left
+      position: bottom-right
       duration: 30
 ```
 
