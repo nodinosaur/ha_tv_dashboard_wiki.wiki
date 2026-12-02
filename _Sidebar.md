@@ -14,6 +14,7 @@
 * [Camera sound](Camera-sound)
 * [Home Control](Home-Control)
 * [Open the app from Home Assistant](Open-the-app-from-Home-Assistant)
+* [Sensors in Home Assistant](Sensors-in-Home-Assistant)
 
 ### 🔔 Notifications
 * [Your first notification](Mobile-Push-notification-config)

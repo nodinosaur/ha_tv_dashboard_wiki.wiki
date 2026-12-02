@@ -206,7 +206,7 @@ mode: single
 
 ### `command_update_sensors`: update the TV's sensors
 
-Sends all of the TV's sensors to Home Assistant now, instead of waiting for the next update.
+Sends all of the TV's [sensors](Sensors-in-Home-Assistant) to Home Assistant now, instead of waiting for the next update.
 
 ```yaml
 alias: Update the TV's sensors when I get home

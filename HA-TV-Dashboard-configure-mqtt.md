@@ -23,7 +23,7 @@ Changes take effect as soon as you save them; there's no need to restart the app
 | :--- | :--- | :--- |
 | **Base Topic** (Settings ii.) | `tv/dashboard/` and the TV's name, such as `tv/dashboard/lounge_tv`: the same name as in its notify action, `notify.mobile_app_lounge_tv` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection`. Each TV needs its own, so you can send to one TV at a time |
 | **Client Id** (Settings ii.) | `tv_dashboard_` and six letters or digits, such as `tv_dashboard_k3x9q2` | The name the TV gives the broker. Every TV on the same broker needs its own: see the note below |
-| **Enable MQTT Discovery** (Discover) | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
+| **Enable MQTT Discovery** (Discover) | off | Adds the TV to Home Assistant as a device with a **Connection** sensor. It goes offline by itself when the TV drops off the broker, unlike the [app's own sensors](Sensors-in-Home-Assistant) |
 | **Discovery Base Topic** (Discover) | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
 | **Discovery Display Name** (Discover) | The TV's name, such as `Lounge TV` | The device's name in Home Assistant |
 | **EnableSSL/TLS Connection** (Version) | off | Connects on port 8883 with TLS |

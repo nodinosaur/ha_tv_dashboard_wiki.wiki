@@ -42,6 +42,7 @@
 | 💡 Switch the lights without leaving the film | [Home Control](Home-Control) |
 | 🎥 Watch all my cameras at once | [Camera wall](Camera-wall) |
 | 🔗 Open the app at a dashboard or camera from Home Assistant | [Open the app from Home Assistant](Open-the-app-from-Home-Assistant) |
+| 📊 Know when the TV is on, or the app has lost Home Assistant | [Sensors in Home Assistant](Sensors-in-Home-Assistant) |
 | 🚇 Show the weather, time, calendar or Tube status | [Information cards](Mobile-Push-notification-types#information-cards) · [MQTT scripts](HA-TV-Dashboard-configure-mqtt) |
 | 🆘 Something isn't working | [How to get logs](How-to-get-logs) · [Reset the app](How-to-reset-ha-tv) · [Report an issue](How-to-report-issues) |
 
