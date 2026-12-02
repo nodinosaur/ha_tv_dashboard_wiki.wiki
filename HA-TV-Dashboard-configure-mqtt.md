@@ -21,8 +21,8 @@ Changes take effect as soon as you save them; there's no need to restart the app
 
 | Setting (tab) | Default | What it's for |
 | :--- | :--- | :--- |
-| **Base Topic** (Settings ii.) | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection` |
-| **Client Id** (Settings ii.) | `tv_dashboard` | Give each TV its own, and its own base topic, if you have more than one |
+| **Base Topic** (Settings ii.) | `tv/dashboard` | The app listens on `<base topic>/command` and says `online` or `offline` on `<base topic>/connection`. With more than one TV, give each its own, such as `tv/lounge`, to send to one TV at a time |
+| **Client Id** (Settings ii.) | `tv_dashboard_` and six letters or digits, such as `tv_dashboard_k3x9q2` | The name the TV gives the broker. Every TV on the same broker needs its own: see the note below |
 | **Enable MQTT Discovery** (Discover) | off | Adds the TV to Home Assistant as a device with a **Connection** sensor |
 | **Discovery Base Topic** (Discover) | `homeassistant` | Home Assistant's discovery prefix; leave it unless you changed it in Home Assistant |
 | **Discovery Display Name** (Discover) | `TV Dashboard` | The device's name in Home Assistant |
@@ -33,6 +33,13 @@ Changes take effect as soon as you save them; there's no need to restart the app
 | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-mqtt-topics.jpg" alt="Settings ii.: Base Topic and Client Id" width="380"> | <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/settings-mqtt-discover.jpg" alt="Discover: MQTT discovery" width="380"> |
 | **Settings ii.** | **Discover** |
+
+> [!IMPORTANT]
+> **More than one TV on the same broker?** Each needs its own client id, or the broker keeps dropping one of them ("session taken over").
+> - **Installed from 2026.12.0:** each TV gets its own id, `tv_dashboard_` and six letters or digits, so there's nothing to do.
+> - **Set up before 2026.12.0:** the TV keeps the old shared id, `tv_dashboard` (as in the screenshot above). On every TV but one, open **Settings → MQTT → Settings ii.** and press **Reset** under **Client Id** once. It gets an id of its own.
+>
+> Reset leaves an id that's already in the new form as it is.
 
 > [!NOTE]
 > With the defaults, everything below publishes to **`tv/dashboard/command`**.
