@@ -86,8 +86,8 @@ See them all, with pictures, in **[Notification types](Mobile-Push-notification-
 | `duration` | Seconds on screen | `5` |
 | `fontsize` | `small`, `medium`, `large` or `max` | `medium` |
 | `width` | The card's width in dp: `240`, or `480` for twice as wide | `240` |
-| `color` | `grey`, `black`, `indigo`, `green`, `red`, `cyan`, `teal`, `amber`, `pink`, or a colour such as `"#282C35"` | depends on the type |
-| `priority_color` | The stripe on the left of an info card, such as `"#4085F3"` | depends on the type |
+| `color` | The card: `grey`, `black`, `indigo`, `green`, `red`, `cyan`, `teal`, `amber`, `pink`, or a colour such as `"#FFF8E1"`. The text turns black or white to suit it | `#282C35`, dark |
+| `priority_color` | The bar on the left of an info card, such as `"#FF6F00"` | by type: [see Colours](Mobile-Push-notification-types#-colours) |
 | `transparency` | `0` to `5`, where `5` is solid | `5` |
 | `show_frame` | `true` or `false`: the border round a camera | `true` |
 | `audio` | `true` plays a camera's [sound](Camera-sound) | silent |

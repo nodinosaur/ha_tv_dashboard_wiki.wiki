@@ -19,7 +19,7 @@ Every card can also have [buttons](Mobile-Push-notification-actions), and the lo
   <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/notifications.jpg" alt="Three info cards over a film" width="820">
 </p>
 
-A title and a message on a card, with a coloured stripe down its left side. `info`, `alert`, `status` and `warning` all use this card. Set its colours with `color` (the card) and `priority_color` (the stripe).
+A title and a message on a card, with a coloured bar down its left side. `info`, `status`, `warning` and `alert` all use this card; the bar's colour tells them apart. See [Colours](#-colours) to choose your own.
 
 ```yaml
 action: notify.mobile_app_<tv>
@@ -39,6 +39,40 @@ data:
   <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-info-icon.jpg" alt="An info card with a washing machine picture: Washing machine, The cycle has finished" width="340"><br>
   <em>With an <code>icon</code>: a picture in Home Assistant's <code>/config/www/tv/</code> folder</em>
 </p>
+
+#### 🎨 Colours
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/tv/notification-colours.jpg" alt="Four info cards on the TV: info with a blue bar, status teal, warning amber and alert red, all on dark cards" width="760"><br>
+  <em>The four types with no colours set: <code>info</code> top left, <code>status</code> top right, <code>warning</code> bottom left, <code>alert</code> bottom right</em>
+</p>
+
+With no colours set, every card is dark (`#282C35`) and the bar shows how much it matters:
+
+| `notif_type` | Bar | Use it for |
+| :--- | :--- | :--- |
+| `info` | 🟦 blue `#42A5F5` | Something to know: the washing is done |
+| `status` | 🟩 teal `#26A69A` | How something is going: 25 minutes left |
+| `warning` | 🟨 amber `#FFB300` | Something to look at soon: a door left open |
+| `alert` | 🟥 red `#EF5350` | Something to act on now: a water leak |
+
+**Choose your own** in `config`: `color` for the card and `priority_color` for the bar. Use a name (`grey`, `black`, `indigo`, `green`, `red`, `cyan`, `teal`, `amber`, `pink`) or any colour as `"#RRGGBB"`, in quotes. Set just one and the other keeps its default.
+
+**The text looks after itself:** it's white on a dark card and black on a light one.
+
+```yaml
+action: notify.mobile_app_<tv>
+data:
+  title: Front door
+  message: Unlocked for 5 minutes
+  data:
+    notif_type: warning
+    config:
+      color: "#FFF8E1"            # a light card: the text turns black
+      priority_color: "#FF6F00"   # a deep orange bar
+      position: top-right
+      duration: 30
+```
 
 #### 😀 Emojis and live values
 
@@ -89,8 +123,6 @@ actions:
         config:
           position: top-left
           duration: 60
-          color: green
-          priority_color: "#00FF00"
 mode: single
 ```
 
