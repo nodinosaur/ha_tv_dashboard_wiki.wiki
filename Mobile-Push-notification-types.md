@@ -90,7 +90,7 @@ data:
   data:
     notif_type: info
     config:
-      position: top-right
+      position: bottom-right
       duration: 30
 ```
 
