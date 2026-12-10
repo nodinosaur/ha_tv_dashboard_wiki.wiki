@@ -1,6 +1,6 @@
 ## 🎬 Notification commands
 
-_From version 2026.12.0 (156)._
+_From version 2026.12.0._
 
 A notification command makes the TV do something: open an app, pause what's playing, set the volume, open a dashboard, close a notification, or send its sensors to Home Assistant. Nothing is shown on the TV.
 

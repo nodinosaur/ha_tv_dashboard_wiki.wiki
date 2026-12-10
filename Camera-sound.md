@@ -1,6 +1,6 @@
 ## 🔊 Camera sound
 
-_From version 2026.12.0 (156)._
+_From version 2026.12.0._
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/nodinosaur/ha_tv_dashboard_wiki/images/showcase/camera-popup-large.jpg" alt="A large camera pop-up over a film" width="820"></p>
 

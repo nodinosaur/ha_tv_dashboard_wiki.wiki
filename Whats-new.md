@@ -1,6 +1,6 @@
 ## ✨ What's new in 2026.12.0
 
-_Release 156, December 2026. The full list is on the TV in **Settings → About → What's new**._
+_December 2026. The full list is on the TV in **Settings → About → What's new**._
 
 ### 🔔 Notifications that do more
 

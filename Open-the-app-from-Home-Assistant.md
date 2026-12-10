@@ -1,6 +1,6 @@
 ## 🔗 Open the app from Home Assistant
 
-_From version 2026.12.0 (156)._
+_From version 2026.12.0._
 
 Home Assistant can open HA TV Dashboard on your TV, and choose what it
 shows: a dashboard, the Cameras screen, one camera, or the notification history. It works on both

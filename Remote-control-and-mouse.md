@@ -1,6 +1,6 @@
 ## 🎮 Remote control and mouse
 
-_From version 2026.12.0 (156)._
+_From version 2026.12.0._
 
 ### Moving around your dashboard: Cursor or Focus
 

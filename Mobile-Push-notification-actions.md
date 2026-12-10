@@ -1,6 +1,6 @@
 ## 🔘 Notification buttons and click to open
 
-_From version 2026.12.0 (156)._
+_From version 2026.12.0._
 
 A notification on the TV can have buttons, as actionable notifications on a phone do. Press one with the remote and Home Assistant gets the same event a phone sends, so one automation works on both. A notification can also open a camera or a dashboard in the app when you press OK on it.
 

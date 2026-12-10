@@ -37,12 +37,6 @@ Some tiles play live video; the rest show a picture that refreshes every 10 seco
 | **Hidden cameras** | Cameras you never want to see. They leave the Cameras tab, the wall and [Home Control](Home-Control), and stay in Home Assistant |
 | **Sound** | A switch and a volume for each camera. See [Camera sound](Camera-sound) |
 
-### How cameras play
-
-From release 157, a camera that Home Assistant offers over WebRTC plays over WebRTC: on the wall, full screen, in [Home Control](Home-Control) and in camera notifications sent with `video: hls`. Any other camera plays Home Assistant's HLS stream, as before. If WebRTC can't start, the camera switches to HLS by itself.
-
-To keep a camera on HLS, give it the feed `hls` in **Settings → Cameras → Feeds**.
-
 ### A camera that plays slowly, or not at all?
 
 <p align="center">

@@ -1,6 +1,6 @@
 ## 📊 Sensors in Home Assistant
 
-_From version 2026.3.2 (144)._
+_From version 2026.3.2._
 
 When you sign in, the TV joins Home Assistant as a device, just like a phone with the companion app. It reports seven sensors you can show on a dashboard or use in automations: whether the app is connected, whether the screen is on, which network it's on, and more.
 
