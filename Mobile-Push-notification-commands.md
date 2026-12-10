@@ -225,7 +225,7 @@ mode: single
 
 ### Not supported
 
-The companion app's other commands, such as `command_activity`, `command_broadcast_intent` and `command_screen_on`, and the phone-only ones (Bluetooth, flashlight, ringer mode and so on), aren't commands on the TV. They're treated as an ordinary notification.
+The companion app's other commands, such as `command_activity`, `command_broadcast_intent` and `command_screen_on`, and the phone-only ones (Bluetooth, flashlight, ringer mode and so on), aren't commands on the TV. Sent on their own, they show nothing. With `config` or `notif_type`, the message is shown as an ordinary notification.
 
 ### See also
 

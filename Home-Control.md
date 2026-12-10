@@ -31,7 +31,7 @@ On the same page, under **Trigger keys**, choose **Add a key** and press a butto
 | :--- | :--- |
 | ✅ Menu, Bookmark, a coloured button | ❌ Home, and app buttons such as Netflix or YouTube |
 
-Choose a **single, double or long press**. The button loses its usual action, so a double press of a button you use often is a good choice.
+Choose a **single, double or long press**. The button's other presses do nothing, except Home and Back, which still do their usual job _(from 2026.12.0)_. So a double press of a button you use often is a good choice.
 
 ### 3️⃣ Press it
 

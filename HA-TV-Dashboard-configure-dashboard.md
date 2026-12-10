@@ -59,6 +59,12 @@ kiosk_mode:
 
 </details>
 
+### 🔍 Bigger or smaller: Style Zoom
+
+**Settings → Dashboard → Settings → Style Zoom** sets the size of the dashboard on the TV: `0.5`, `0.75` (the default), `1.0` or `1.25`. A smaller zoom fits more cards on the screen. It's marked experimental: if your dashboard looks wrong, go back to `0.75`.
+
+From 2026.12.0, Home Assistant's pages fill the screen when zoomed.
+
 ### 🎮 Moving around: Cursor or Focus
 
 In **Settings → Dashboard → Settings → Remote control**, choose how the remote works on your dashboard:
@@ -81,6 +87,6 @@ More in [Remote control and mouse](Remote-control-and-mouse).
 An automation can open any dashboard by its path, for example `hatvdash://dashboard/dashboard-television/0`, or with the [`command_webview`](Mobile-Push-notification-commands#command_webview-open-a-dashboard) notification command. See [Open the app from Home Assistant](Open-the-app-from-Home-Assistant).
 
 > [!TIP]
-> **A blank or stuck dashboard?** On the full edition, the app reloads a dashboard that doesn't appear, then offers a **Reload** button. If it keeps happening, [send us the logs](How-to-get-logs).
+> **A blank or stuck dashboard?** The app reloads a dashboard that doesn't appear, once. If it still hasn't appeared, it says **Home Assistant hasn't appeared**, with a **Reload** button. Before 2026.12.0 only the full edition's GeckoView did this. If it keeps happening, [send us the logs](How-to-get-logs).
 >
 > **"Home Assistant couldn't be loaded from this address"** _(from 2026.12.0)_: the Dashboard tab shows the address it tried, with a **Reload** button. Check that Home Assistant is running, and the dashboard's path in **Settings → Dashboard**.

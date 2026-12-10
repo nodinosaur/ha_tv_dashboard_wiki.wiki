@@ -22,7 +22,7 @@ We suggest a Home Assistant user just for the TV, called `Television` for exampl
 The app searches your network for Home Assistant. This usually takes a few seconds.
 
 - **Found it?** Select your server. It's marked _Found on your network_.
-- **Not there?** Choose **Enter an address** and type the address you open Home Assistant with in a browser, with its port:
+- **Not there?** Choose **Enter an address** and type Home Assistant's IP address or name, such as `192.168.1.10` or `homeassistant.local`. You can leave out `http://` and the port: the TV finds them _(from 2026.12.0)_. A full address, such as these, is used as typed:
 
 | Example | When |
 | :--- | :--- |
@@ -47,7 +47,7 @@ If it can't connect, the app says why, and what to try:
 
 ### Step 2 · Sign in
 
-Home Assistant's own login page opens. Sign in with the user you made for the TV. The app asks Home Assistant for its own access token; your password isn't kept.
+Home Assistant's own login page opens. Sign in with the user you made for the TV. The app asks Home Assistant for its own access token; your password isn't kept. Picked the wrong server? <kbd>Back</kbd> on the login page returns to the list _(from 2026.12.0)_.
 
 ### Step 3 · Name this TV
 

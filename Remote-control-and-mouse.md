@@ -16,8 +16,9 @@ There are two ways to use your Home Assistant dashboard with the remote. Choose 
 - Back shows the app's tabs.
 
 **Focus**
-- No pointer. The arrows move from card to card, in the direction you press, and the dashboard scrolls to keep the selected card in view. A blue outline shows which card is selected.
-- The arrows also reach the dashboard's view tabs at the top and the Home Assistant sidebar.
+- No pointer. The arrows move from card to card, in the direction you press, and the dashboard scrolls to keep the selected card in view. An outline in your theme's main colour (blue unless you've changed it) shows which card is selected.
+- Cards that only answer a click, such as Mushroom cards, can be selected too.
+- The arrows also reach the dashboard's view tabs at the top and the Home Assistant sidebar. Left and Right move into and out of the sidebar; Up and Down stay on the side you're on, and scroll the page when there's nothing more that way.
 - OK selects: it runs the card's tap action, switches the view, or opens a page from the sidebar.
 - In a dialog, such as a card's more-info dialog, the arrows stay inside it. A slider moves with the arrows along it.
 - Back closes an open Home Assistant dialog first. With no dialog open, it shows the app's tabs.

@@ -48,7 +48,7 @@ data:
 > [!NOTE]
 > **Sending to a notify group with your phones?** From 2026.12.0 those notifications pop up on the TV too, since a title and message are enough. Send to the TV's own `notify.mobile_app_<tv>` instead, or leave the TV out of the group.
 >
-> Messages meant only for phones, such as `request_location_update` or `remove_channel`, still show nothing on the TV.
+> Messages meant only for phones, such as `request_location_update`, `remove_channel` or a phone's own `command_` messages, still show nothing on the TV, unless the notification has `config` or `notif_type`.
 
 ### How a notification is built
 
@@ -111,15 +111,15 @@ All optional: anything you leave out takes the default here.
 
 **Several at once:** notifications at different positions show together. A new one at the same position replaces the old one.
 
-> [!CAUTION]
-> Check the spelling of every key and value. A mistyped one can upset the app's notification history, and the only fix is to [reset the app](How-to-reset-ha-tv).
+> [!TIP]
+> **Check the spelling of every key and value.** A key the app doesn't know is ignored, so a misspelt one changes nothing. A colour it can't read, such as `orange`, gives the default colour _(from 2026.12.0)_. Before that, it could crash the app, and the fix was to [reset the app](How-to-reset-ha-tv).
 
 ### Where to next?
 
 | | |
 | :--- | :--- |
 | 🖼️ [Notification types](Mobile-Push-notification-types) | Every kind of card, with a picture and an example |
-| 📹 [Camera snapshot automation](Mobile-Push-notifcation-camera-snapshot-example-automation) | A camera pop-up from a button press or a motion sensor |
+| 📹 [Camera snapshot automation](Mobile-Push-notification-camera-snapshot-example-automation) | A camera pop-up from a button press or a motion sensor |
 | 🚪 [Doorbell: person detected](Mobile-Push-notification-Detect-person) | A Nest doorbell's person alert, with its picture |
 | 🔘 [Buttons and click to open](Mobile-Push-notification-actions) | Answer a notification with the remote |
 | 🎬 [Commands](Mobile-Push-notification-commands) | Make the TV do something, with nothing shown |
@@ -127,4 +127,4 @@ All optional: anything you leave out takes the default here.
 
 ### The notification history
 
-Notifications sent without a `notif_type` that have a `video` or an `image` are kept on the **Notifications** tab, newest first, with their picture. They're kept even if the picture doesn't load and an info card is shown instead. A notification with neither, such as one with only a title and message (with or without `config`), is shown but not kept. In **Quick Settings** (top right of the main screen), **Pause notifications** stops them appearing for a while, and **Clear notifications** empties the history.
+Notifications sent without a `notif_type` that have a `video`, an `image` or a camera's `entity_id` are kept on the **Notifications** tab, newest first, with their picture. They're kept even if the picture doesn't load and an info card is shown instead. A notification with none of these, such as one with only a title and message (with or without `config`), is shown but not kept. In **Quick Settings** (top right of the main screen), **Pause notifications** stops them appearing for a while, and **Clear notifications** empties the history.
