@@ -21,7 +21,7 @@
 * [Notification types](Mobile-Push-notification-types)
 * [Buttons and click to open](Mobile-Push-notification-actions)
 * [Commands](Mobile-Push-notification-commands)
-* [Camera pop-up automations](Mobile-Push-notifcation-camera-snapshot-example-automation)
+* [Camera pop-up automations](Mobile-Push-notification-camera-snapshot-example-automation)
 * [Nest doorbell on the TV](Mobile-Push-notification-Detect-person)
 
 ### 📡 MQTT scripts

@@ -109,4 +109,4 @@ Add buttons, and the TV can unlock the door. See [Notification buttons](Mobile-P
 
 ### Not a Nest?
 
-Any camera works. Leave out `image` and the TV takes its own picture from the camera: see [Camera pop-up automations](Mobile-Push-notifcation-camera-snapshot-example-automation).
+Any camera works. Leave out `image` and the TV takes its own picture from the camera: see [Camera pop-up automations](Mobile-Push-notification-camera-snapshot-example-automation).

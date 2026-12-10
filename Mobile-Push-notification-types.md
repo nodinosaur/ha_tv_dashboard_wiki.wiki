@@ -86,7 +86,7 @@ Emojis work in the title and message, and make a card easy to read from the sofa
 action: notify.mobile_app_<tv>
 data:
   title: Passive cooling active
-  message: Home cools passively • 🔋 100% • ⚡️ 2.49 Kw
+  message: Home cools passively • 🔋 100% • ⚡️ 2.49 kW
   data:
     notif_type: info
     config:
@@ -207,7 +207,7 @@ data:
   <em><code>width: 480</code></em>
 </p>
 
-Full automations: [Camera snapshot](Mobile-Push-notifcation-camera-snapshot-example-automation) · [Nest doorbell, person detected](Mobile-Push-notification-Detect-person).
+Full automations: [Camera snapshot](Mobile-Push-notification-camera-snapshot-example-automation) · [Nest doorbell, person detected](Mobile-Push-notification-Detect-person).
 
 ---
 

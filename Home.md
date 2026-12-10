@@ -36,7 +36,7 @@
 | :--- | :--- |
 | 🖥️ Show a dashboard on the TV | [Configure Dashboard](HA-TV-Dashboard-configure-dashboard) · [Remote control and mouse](Remote-control-and-mouse) |
 | 🔔 Pop up a message from an automation | [Your first notification](Mobile-Push-notification-config) · [Notification types](Mobile-Push-notification-types) |
-| 📹 See who's at the door, over the film | [Camera notifications](Mobile-Push-notifcation-camera-snapshot-example-automation) · [Camera sound](Camera-sound) |
+| 📹 See who's at the door, over the film | [Camera notifications](Mobile-Push-notification-camera-snapshot-example-automation) · [Camera sound](Camera-sound) |
 | 🔘 Answer a notification with the remote | [Notification buttons](Mobile-Push-notification-actions) |
 | 🎬 Pause the film, open an app, set the volume | [Notification commands](Mobile-Push-notification-commands) |
 | 💡 Switch the lights without leaving the film | [Home Control](Home-Control) |
