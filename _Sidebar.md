@@ -12,6 +12,7 @@
 * [Remote control and mouse](Remote-control-and-mouse)
 * [Camera wall](Camera-wall)
 * [Camera sound](Camera-sound)
+* [Camera feeds](Camera-feeds)
 * [Home Control](Home-Control)
 * [Open the app from Home Assistant](Open-the-app-from-Home-Assistant)
 * [Sensors in Home Assistant](Sensors-in-Home-Assistant)
