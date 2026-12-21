@@ -2,7 +2,7 @@
 
 _From version 2026.3.2._
 
-When you sign in, the TV joins Home Assistant as a device, just like a phone with the companion app. It reports seven sensors you can show on a dashboard or use in automations: whether the app is connected, whether the screen is on, which network it's on, and more.
+When you sign in, the TV joins Home Assistant as a device, just like a phone with the companion app. It reports eight sensors you can show on a dashboard or use in automations: whether the app is connected, whether the screen is on, which network it's on, and more.
 
 There's nothing to set up. To see them, go to **Settings → Devices & services → Mobile App** in Home Assistant and select your TV.
 
@@ -20,7 +20,8 @@ The entity ids start with your TV's name, the same name as its notify action. Fo
 | **Connection State** | `sensor.lounge_tv_connection_state` | The connection in detail: `Authenticated` when all is well, or `Connecting`, `Closed`, `ConnectionFailure`, `AuthInvalid` and so on. The same as the connection ring at the top of the app |
 | **Last Connected** | `sensor.lounge_tv_last_connected` | When the app last connected to Home Assistant |
 | **App Version** | `sensor.lounge_tv_app_version` | The app's version and build number |
-| **Screen** | `binary_sensor.lounge_tv_screen` | `On` while the TV is on, `Off` when it's in standby |
+| **Screen** | `binary_sensor.lounge_tv_screen` | `On` while the TV is on, `Off` when it's in standby. It stays `On` while the screensaver shows |
+| **Ambient Mode** | `binary_sensor.lounge_tv_ambient_mode` | `On` while the TV shows its screensaver, `Off` otherwise and in standby. `Unknown` after the app starts, until the screensaver or the screen next changes _(from 2026.12.2)_ |
 | **Network Type** | `sensor.lounge_tv_network_type` | `WiFi` or `Ethernet` |
 | **Free Storage** | `sensor.lounge_tv_free_storage` | The TV's free space, in MB |
 
@@ -29,9 +30,10 @@ The entity ids start with your TV's name, the same name as its notify action. Fo
 
 ### When they update
 
-The TV sends all seven together whenever:
+The TV sends all eight together whenever:
 - the app connects to Home Assistant, or loses its connection,
-- the screen turns on or off, or
+- the screen turns on or off,
+- the screensaver starts or stops, or
 - the network changes, for example from WiFi to Ethernet.
 
 There's no timer, so **Free Storage** can be a while out of date. To get fresh values now, send the TV [`command_update_sensors`](Mobile-Push-notification-commands#command_update_sensors-update-the-tvs-sensors) _(from 2026.12.0)_.
